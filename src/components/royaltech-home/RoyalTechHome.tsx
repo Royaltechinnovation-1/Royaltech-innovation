@@ -156,142 +156,6 @@ const faqs: { question: string; answer?: string }[] = [
   { question: "Does RoyalTech provide ongoing technical support?" },
 ];
 
-type Review = {
-  name: string;
-  position?: string;
-  details: string;
-  rating: number;
-  reviewText: string;
-};
-
-const reviews: Review[] = [
-  {
-    name: "Michael Thompson",
-    position: "Founder, NextGen Enterprises · Australia",
-    details: "1 review · a week ago",
-    rating: 5,
-    reviewText:
-      "RoyalTech Innovation demonstrated outstanding technical expertise from planning to implementation. They understood our business vision and delivered a reliable digital solution. Their professionalism, attention to detail, and timely delivery exceeded our expectations.",
-  },
-  {
-    name: "Sophia Williams",
-    position: "Operations Head, Global Business Group · UAE",
-    details: "1 review · new",
-    rating: 5,
-    reviewText:
-      "RoyalTech Innovation transformed the way we manage our business operations. Their team delivered excellent technical solutions with great communication and professionalism. We truly appreciate their dedication, quality of work, and commitment to delivering results.",
-  },
-  {
-    name: "Sarah Mitchell",
-    position: "Managing Director, TechVision Inc. · USA",
-    details: "2 review · a week ago",
-    rating: 5,
-    reviewText:
-      "Working with RoyalTech Innovation was a wonderful experience. Their software solution streamlined our workflow and significantly improved productivity. The team understood our requirements perfectly and provided outstanding support throughout the project.",
-  },
-  {
-    name: "James Anderson",
-    position: "CEO, Anderson Digital Solutions · Uk",
-    details: "1 review · a week ago",
-    rating: 5,
-    reviewText:
-      "Their CRM and ERP solutions helped us simplify complex business operations and improve efficiency. The team was highly professional, responsive, and supportive throughout the process. RoyalTech Innovation has become a trusted technology partner for our business.",
-  },
-  {
-    name: "Mohit Sankhyan",
-    position: "Founder, Healthcare Solutions.",
-    details: "1 review · a week ago",
-    rating: 5,
-    reviewText:
-      "I had Royal Tech Innovation, Mohali develop an ERP for my healthcare business, and honestly, they did a great job. They understood my business requirements very well and developed an excellent ERP accordingly. Their team's work, dedication, and support were very impressive. The overall experience was very good. Thank you so much, Royal Tech Innovation, Mohali, for your amazing work! Highly recommended. 🙌",
-  },
-  {
-    name: "Rohit Verma",
-    position: "Business Development Professional",
-    details: "3 reviews · 2 hours ago",
-    rating: 5,
-    reviewText:
-      "Excellent experience with Royal Tech Innovation! The team is highly professional, supportive, and dedicated. They provide quality services with great attention to detail. Highly recommended for anyone looking for reliable and innovative solutions.",
-  },
-  {
-    name: "Vk",
-    position: "Marketing Consultant",
-    details: "1 review · 2 hours ago",
-    rating: 5,
-    reviewText:
-      "I had a great experience with Royaltech Innovation. Their team was professional, supportive, and helpful throughout the website development process. They understood my requirements and delivered a website that met my expectations. I really appreciate their work, communication, and dedication. Highly recommended for website development and IT services!",
-  },
-  {
-    name: "Ashman Momi",
-    position: "Business Consultant",
-    details: "2 hours ago · New",
-    rating: 5,
-    reviewText:
-      "Really happy with my experience at Royal Tech Innovation. The staff is friendly, knowledgeable, and always ready to help. Their dedication and professionalism make them stand out.",
-  },
-  {
-    name: "Vikram Singh",
-    position: "Business Professional",
-    details: "2 hours ago · New",
-    rating: 5,
-    reviewText:
-      "I had a wonderful experience with Royal Tech Innovation for their digital marketing services. Their team is highly professional, creative, and knowledgeable about the latest digital marketing trends. They took the time to understand my business goals and provided valuable suggestions to improve online visibility, brand awareness, and audience engagement.",
-  },
-  {
-    name: "Diya",
-    position: "Founder, Growth Marketing",
-    details: "2 hours ago · New",
-    rating: 5,
-    reviewText:
-      "I had a great experience with Royaltech Innovation. Their IT consulting services were really helpful and professional. The team understood my requirements, provided useful guidance, and helped me with the right solutions. I appreciate their support, knowledge, and dedication. Highly recommended for IT consulting services!",
-  },
-  {
-    name: "Adab Bawa",
-    position: "Operations Manager",
-    details: "1 review · 2 hours ago · New",
-    rating: 5,
-    reviewText:
-      "I had a great experience with Royal Tech Innovation for their web development services. The management is highly professional, supportive, and understanding. They have a clear vision, excellent coordination, and a very positive approach towards understanding client requirements.",
-  },
-  {
-    name: "Dhamu",
-    position: "Technology Consultant",
-    details: "2 hours ago · New",
-    rating: 5,
-    reviewText:
-      "I had an excellent experience with Royal Tech Innovation for their web development services. Their team is highly skilled, professional, and dedicated to delivering quality solutions. They demonstrated a clear understanding of my requirements and transformed ideas into a well-structured, modern, and user-friendly website.",
-  },
-  {
-    name: "Abhi",
-    position: "Founder, Digital Ventures",
-    details: "2 hours ago · New",
-    rating: 5,
-    reviewText:
-      "I had a great experience with Royal Tech Innovation for IT consultancy services. Their team demonstrated strong technical knowledge, professionalism, and a clear understanding of business requirements. They provided valuable guidance, practical recommendations, and effective technology solutions. Communication was smooth, and the overall experience was excellent.",
-  },
-];
-
-/** One review card. Star count comes from `rating`. */
-function ReviewCard({ review }: { review: Review }) {
-  return (
-    <div className="glass flex w-[min(78vw,300px)] shrink-0 flex-col gap-3 rounded-3xl p-5 sm:w-[340px] sm:gap-4 sm:p-7">
-      <div className="flex items-center gap-1 text-amber-300" role="img" aria-label={`${review.rating} out of 5 stars`}>
-        {Array.from({ length: 5 }, (_, i) => (
-          <span key={i} aria-hidden="true" className={i < review.rating ? "text-xl" : "text-xl text-white/25"}>
-            ★
-          </span>
-        ))}
-      </div>
-      <p className="text-sm leading-relaxed text-white/85">“{review.reviewText}”</p>
-      <div className="mt-auto pt-2">
-        <p className="font-semibold text-white">{review.name}</p>
-        {review.position && <p className="text-xs text-accent">{review.position}</p>}
-        <p className="mt-1 text-xs text-white/50">{review.details}</p>
-      </div>
-    </div>
-  );
-}
-
 const email = "info@royaltechinnovation.co.in";
 const phone = "+91 86790 16505";
 
@@ -598,8 +462,8 @@ export default function RoyalTechHome() {
               </p>
             </div>
 
-            <div className="mt-8 grid items-stretch gap-4 sm:mt-12 sm:gap-6 lg:grid-cols-[1fr_1.25fr]">
-              <div data-stagger className="flex flex-col gap-4">
+            <div className="mt-8 grid items-start gap-4 sm:mt-12 sm:gap-6 lg:grid-cols-[1fr_1.25fr]">
+              <div data-stagger className="flex h-fit flex-col gap-4 self-start">
                 {faqs.map((faq, i) => (
                   <details key={faq.question} className="glass group rounded-2xl p-4 sm:p-6 md:p-7">
                     <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-semibold md:text-lg [&::-webkit-details-marker]:hidden">
@@ -621,14 +485,14 @@ export default function RoyalTechHome() {
               </div>
 
               {/* Picture sits on the right with no panel behind it. Shown at its full proportions, never cropped. */}
-              <div data-reveal data-delay="0.15" className="order-first flex items-center justify-center lg:order-last lg:-mt-24 lg:self-start">
+              <div data-reveal data-delay="0.15" className="order-first flex items-center justify-center lg:order-last lg:-mt-24 lg:self-start xl:sticky xl:top-24">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src="https://res.cloudinary.com/dwnnakrrh/image/upload/v1795681192/FAQ3_2_s4amwg.png"
                   alt="Frequently asked questions about RoyalTech Innovation"
                   loading="lazy"
                   draggable={false}
-                  className="block h-auto w-full max-w-full"
+                  className="block h-auto w-full max-w-full xl:max-h-[38rem] xl:w-auto"
                 />
               </div>
             </div>
@@ -647,26 +511,8 @@ export default function RoyalTechHome() {
           </div>
         </section>
 
-        {/* REVIEWS: cards slide to the right in a loop; hover pauses */}
-        <section id="reviews" className="section-y">
-          <div className="page-wrap">
-            <p className="text-xs tracking-[0.3em] text-accent uppercase">Reviews</p>
-            <h2 className="mt-3 text-2xl font-semibold sm:mt-4 sm:text-3xl md:text-5xl">What Our Clients Say</h2>
-          </div>
-
-          <div className="reviews-strip mt-8 overflow-hidden sm:mt-12 [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)] [-webkit-mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
-            <div className="reviews-track flex w-max gap-6 px-3">
-              {reviews.map((review) => (
-                <ReviewCard key={`a-${review.name}`} review={review} />
-              ))}
-              {reviews.map((review) => (
-                <div key={`b-${review.name}`} aria-hidden="true" className="contents">
-                  <ReviewCard review={review} />
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+        {/* REVIEWS / TESTIMONIALS: Swiper Cards Effect with Dark Glass Theme */}
+        <HomeReviewsSwiper />
 
         {/* VISIT: enquiry form on the left, office map on the right */}
         <section id="visit" className="pt-10 pb-4 sm:pt-14 sm:pb-6 md:pt-16 md:pb-8">

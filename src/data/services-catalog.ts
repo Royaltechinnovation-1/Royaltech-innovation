@@ -12,6 +12,7 @@ export type Service = {
   title: string;
   /** Key into the icon map in ServicesShowcase. */
   icon: string;
+  image?: string;
   shortDesc: string;
   fullDesc: string;
   deliverables: string[];
@@ -27,6 +28,7 @@ export const SERVICES: Service[] = [
         pillarLabel: 'Core Services',
         title: 'Web Development',
         icon: 'globe',
+        image: '/service-web.jpg',
         shortDesc: 'High-speed, SEO-engineered web applications and enterprise portals built with modern reactive architectures.',
         fullDesc: 'We design and engineer ultra-responsive websites, progressive web apps, and enterprise customer portals that deliver sub-second load times, rock-solid security, and seamless cross-device experiences.',
         deliverables: [
@@ -44,6 +46,7 @@ export const SERVICES: Service[] = [
         pillarLabel: 'Core Services',
         title: 'Mobile App Development',
         icon: 'mobile-screen-button',
+        image: '/service-app.jpg',
         shortDesc: 'Native and cross-platform iOS & Android applications crafted for intuitive engagement and offline reliability.',
         fullDesc: 'From consumer-facing mobile products to field-force enterprise apps, we build smooth, high-retention iOS and Android applications backed by scalable cloud APIs.',
         deliverables: [
@@ -61,6 +64,7 @@ export const SERVICES: Service[] = [
         pillarLabel: 'Core Services',
         title: 'Custom Software',
         icon: 'code',
+        image: '/service-software.jpg',
         shortDesc: 'Bespoke software systems engineered around your proprietary business logic and operational workflows.',
         fullDesc: 'Off-the-shelf tools limit differentiation. We build tailored software platforms from the ground up that unify legacy databases, automate complex rules, and scale effortlessly.',
         deliverables: [
@@ -78,6 +82,7 @@ export const SERVICES: Service[] = [
         pillarLabel: 'Core Services',
         title: 'UI/UX & Product Design',
         icon: 'pen-nib',
+        image: '/service-uiux.jpg',
         shortDesc: 'Research-backed user interfaces, interactive prototypes, and cohesive design systems that convert.',
         fullDesc: 'We translate complex workflows into effortless digital experiences through user research, interactive wireframing, and modular component libraries.',
         deliverables: [
@@ -95,6 +100,7 @@ export const SERVICES: Service[] = [
         pillarLabel: 'Core Services',
         title: 'ERP & CRM Solutions',
         icon: 'diagram-project',
+        image: '/svc-crm.jpg',
         shortDesc: 'Unified customer and resource management integrations that eliminate data silos across departments.',
         fullDesc: 'We configure, customize, and interconnect your CRM and ERP ecosystems so sales, finance, and operations operate from a single real-time source of truth.',
         deliverables: [
@@ -112,6 +118,7 @@ export const SERVICES: Service[] = [
         pillarLabel: 'Core Services',
         title: 'Digital Marketing',
         icon: 'bullhorn',
+        image: '/service-marketing.jpg',
         shortDesc: 'Data-driven SEO, performance acquisition, and conversion funnels engineered for measurable pipeline ROI.',
         fullDesc: 'Combine technical search dominance with targeted paid acquisition and analytics attribution to attract qualified enterprise buyers and lower acquisition costs.',
         deliverables: [
@@ -129,6 +136,7 @@ export const SERVICES: Service[] = [
         pillarLabel: 'Core Services',
         title: 'IT Consulting',
         icon: 'compass-drafting',
+        image: '/svc-graphic-it.png',
         shortDesc: 'Strategic technology roadmaps, security audits, and digital transformation leadership from senior architects.',
         fullDesc: 'Make confident technology investments. Our principal consultants assess your infrastructure, eliminate technical debt, and design phased modernization roadmaps.',
         deliverables: [
@@ -146,6 +154,7 @@ export const SERVICES: Service[] = [
         pillarLabel: 'Core Services',
         title: 'Business Automation',
         icon: 'gears',
+        image: '/svc-graphic-web.png',
         shortDesc: 'Eliminate repetitive manual processes across finance, HR, and operations with automated digital pipelines.',
         fullDesc: 'Connect your disconnected SaaS tools and internal spreadsheets into reliable, zero-touch automated workflows that save hundreds of staff hours every month.',
         deliverables: [

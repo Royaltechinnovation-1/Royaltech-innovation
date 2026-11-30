@@ -1,3 +1,4 @@
+import { Inter } from "next/font/google";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -51,7 +52,6 @@ import {
   CustomSaasVisual,
   FeatureFlowVisual,
   FeatureVisual,
-  HeroVisual,
   IndustriesVisual,
   IntegrationEcosystemVisual,
   IntegrationVisual,
@@ -68,6 +68,8 @@ import {
 } from "./visuals";
 import "./saas-development.css";
 
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
+
 const serviceVisuals = {
   "custom-saas-development": <CustomSaasVisual />,
   "saas-product-development": <ProductDevVisual />,
@@ -79,7 +81,7 @@ const serviceVisuals = {
 function Breadcrumbs() {
   return (
     <nav className="sd-breadcrumb" aria-label="Breadcrumb">
-      <div className="sd-container">
+      {/* <div className="sd-container">
         <ol>
           <li><Link href="/">Home</Link></li>
           <li aria-hidden="true">/</li>
@@ -87,7 +89,7 @@ function Breadcrumbs() {
           <li aria-hidden="true">/</li>
           <li aria-current="page">SaaS Development</li>
         </ol>
-      </div>
+      </div> */}
     </nav>
   );
 }
@@ -123,12 +125,11 @@ function Hero() {
             <span><Check size={14} /> Architecture aligned to requirements</span>
           </div>
         </div>
-        <HeroVisual />
       </div>
-      <div className="sd-container sd-hero-bottom">
+      {/* <div className="sd-container sd-hero-bottom">
         <span className="sd-scroll-cue"><i /> Scroll to explore</span>
         <span>SaaS Development Company · Custom SaaS Platforms · Multi-Tenant SaaS Applications</span>
-      </div>
+      </div> */}
     </section>
   );
 }
@@ -562,8 +563,8 @@ function Benefits() {
         />
         <div data-reveal><BenefitsVisual /></div>
         <ul className="sd-benefit-grid" data-reveal>
-          {benefits.map((benefit) => (
-            <li key={benefit.title}><CheckItem><strong>{benefit.title}</strong> — {benefit.text}</CheckItem></li>
+          {benefits.map((benefit,idx) => (
+            <CheckItem key={idx}><strong>{benefit.title}</strong> — {benefit.text}</CheckItem>
           ))}
         </ul>
       </div>
@@ -651,7 +652,7 @@ function FinalCta() {
 
 export default function SaasDevelopmentPage() {
   return (
-    <div className="sd-page">
+    <div className={`sd-page ${inter.variable}`}>
       <ScrollReveal />
       <Breadcrumbs />
       <Hero />

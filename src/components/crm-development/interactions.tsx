@@ -6,9 +6,32 @@ import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 export function FaqAccordion({ items }: { items: readonly { question: string; answer: string }[] }) {
   const [open, setOpen] = useState<number | null>(0);
   const baseId = useId();
+  const listRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const list = listRef.current;
+    const intro = list?.closest(".crm-faq-layout")?.querySelector<HTMLElement>(".crm-faq-intro");
+    if (!list || !intro) return;
+
+    const syncHeight = () => {
+      list.style.height = `${intro.offsetHeight}px`;
+    };
+
+    syncHeight();
+
+    const observer = typeof ResizeObserver === "undefined" ? null : new ResizeObserver(syncHeight);
+    observer?.observe(intro);
+    window.addEventListener("resize", syncHeight);
+
+    return () => {
+      observer?.disconnect();
+      window.removeEventListener("resize", syncHeight);
+      list.style.height = "";
+    };
+  }, []);
 
   return (
-    <div className="crm-faq-list">
+    <div className="crm-faq-list" ref={listRef}>
       {items.map((item, index) => {
         const isOpen = open === index;
         const panelId = `${baseId}-panel-${index}`;

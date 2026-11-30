@@ -1,20 +1,20 @@
 /* CRM Development landing page — RoyalTech Innovation */
 .crm-page {
-  --crm-navy: #061729;
-  --crm-navy-2: #0a2743;
-  --crm-navy-3: #0f3c5f;
-  --crm-cyan: #25c8e8;
-  --crm-cyan-bright: #6ee7f7;
-  --crm-blue: #3e7bff;
-  --crm-violet: #8b6cf5;
-  --crm-green: #4dd9a8;
-  --crm-amber: #ffc46b;
-  --crm-ink: #0a1e32;
-  --crm-body: #51677e;
-  --crm-line: #dce7ef;
-  --crm-soft: #f2f7fa;
-  --crm-bg: #f8fbfd;
-  --crm-shadow: 0 20px 55px rgba(7, 28, 50, 0.11);
+  --crm-navy: #020617;
+  --crm-navy-2: #0a1220;
+  --crm-navy-3: #13243a;
+  --crm-cyan: #67e8f9;
+  --crm-cyan-bright: #a5f3fc;
+  --crm-blue: #67e8f9;
+  --crm-violet: #a5f3fc;
+  --crm-green: #67e8f9;
+  --crm-amber: #67e8f9;
+  --crm-ink: #ffffff;
+  --crm-body: rgba(255, 255, 255, 0.78);
+  --crm-line: rgba(255, 255, 255, 0.18);
+  --crm-soft: rgba(255, 255, 255, 0.05);
+  --crm-bg: #020617;
+  --crm-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.7);
   position: relative;
   isolation: isolate;
   overflow: clip;
@@ -533,7 +533,7 @@
 }
 
 .crm-hero h1 {
-  max-width: 660px;
+  /* max-width: 660px; */
   margin: 24px 0 18px;
   font-size: clamp(2.65rem, 5.1vw, 4.35rem);
   line-height: 1.045;
@@ -7366,7 +7366,7 @@
 
 .crm-intro-visual {
   position: relative;
-  padding: 14px 0 28px;
+  padding: 14px;
 }
 
 .crm-intro-window {
@@ -8348,7 +8348,7 @@
 /* ---------- Workflow ---------- */
 .crm-workflow {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 10px;
   margin: 0;
   padding: 0;
@@ -10087,4 +10087,464 @@
   .crm-cta-window-three { left: 4%; }
 }
 
+/* ---------- Home-aligned dark glass theme ---------- */
+.crm-page {
+  color-scheme: dark;
+  font-family: var(--font-inter), Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  /* background:
+    linear-gradient(180deg, rgba(2, 6, 23, 0.86) 0%, rgba(2, 6, 23, 0.7) 55%, rgba(2, 6, 23, 0.86) 100%),
+    url("/images/office-bg.png") center / cover fixed no-repeat; */
+  -webkit-font-smoothing: antialiased;
+}
+
+.crm-page ::selection {
+  background: rgba(103, 232, 249, 0.35);
+}
+
+.crm-page .crm-breadcrumb,
+.crm-page .crm-hero,
+.crm-page .crm-section,
+.crm-page .crm-section.is-dark,
+.crm-page .crm-final-cta {
+  color: #fff;
+  background:
+    radial-gradient(circle at 12% 10%, rgba(103, 232, 249, 0.08), transparent 30%),
+    radial-gradient(circle at 88% 84%, rgba(103, 232, 249, 0.06), transparent 32%),
+    linear-gradient(145deg, rgba(2, 6, 23, 0.76), rgba(10, 18, 32, 0.6));
+}
+
+.crm-page .crm-hero-bg,
+.crm-page .crm-cta-bg,
+.crm-page .crm-section.is-dark::before {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+}
+
+.crm-page .crm-hero-gridlines {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+}
+
+.crm-page h1,
+.crm-page h2 {
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+}
+
+.crm-page h3,
+.crm-page h4 {
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.crm-page p,
+.crm-page li {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.crm-page strong,
+.crm-page b {
+  color: #fff;
+}
+
+.crm-page a {
+  color: inherit;
+}
+
+.crm-page .crm-eyebrow,
+.crm-page .crm-eyebrow.is-light {
+  color: var(--crm-cyan);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+}
+
+.crm-page .crm-eyebrow::before {
+  background: currentColor;
+}
+
+.crm-page .crm-section-heading p,
+.crm-page .crm-section-heading.is-light p,
+.crm-page .crm-intro-copy > p,
+.crm-page .crm-feature-copy > p,
+.crm-page .crm-environment-copy > p,
+.crm-page .crm-workflow-step p,
+.crm-page .crm-process-step p,
+.crm-page .crm-industry-row p,
+.crm-page .crm-security-list li,
+.crm-page .crm-industries-aside .crm-check-item,
+.crm-page .crm-benefit-grid .crm-check-item,
+.crm-page .crm-faq-help p,
+.crm-page .crm-faq-panel p,
+.crm-page .crm-related-link small,
+.crm-page .crm-final-cta-copy > p,
+.crm-page .crm-panel-label,
+.crm-page .crm-metric-label,
+.crm-page .crm-metric-note,
+.crm-page .crm-resource-top,
+.crm-page .crm-status-line,
+.crm-page .crm-flow-step,
+.crm-page .crm-float-row,
+.crm-page .crm-module-row,
+.crm-page .crm-student-row,
+.crm-page .crm-app-table-row,
+.crm-page .crm-eco-part,
+.crm-page .crm-illustration-note,
+.crm-page .crm-note,
+.crm-page .crm-note-light {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.crm-page .crm-service-copy h3,
+.crm-page .crm-workflow-step h3,
+.crm-page .crm-process-step h3,
+.crm-page .crm-industry-row h3,
+.crm-page .crm-faq-help h3,
+.crm-page .crm-related-link span,
+.crm-page .crm-mini-node strong,
+.crm-page .crm-eco-node span,
+.crm-page .crm-product-step strong,
+.crm-page .crm-region strong,
+.crm-page .crm-metric strong {
+  color: #fff;
+}
+
+.crm-page .crm-section-foot-cta,
+.crm-page .crm-section-foot-cta-dark,
+.crm-page .crm-intro-points,
+.crm-page .crm-tabs,
+.crm-page .crm-tab-list,
+.crm-page .crm-feature-metric,
+.crm-page .crm-environment-dashboard,
+.crm-page .crm-workflow-step,
+.crm-page .crm-process-step,
+.crm-page .crm-industry-row,
+.crm-page .crm-industries-aside,
+.crm-page .crm-faq-help,
+/* .crm-page .crm-faq-item, */
+.crm-page .crm-related-link,
+.crm-page .crm-integration-highlight,
+.crm-page .crm-security-highlight,
+.crm-page .crm-ecosystem-visual,
+.crm-page .crm-eco-node,
+.crm-page .crm-eco-window,
+.crm-page .crm-tech-card,
+.crm-page .crm-why-item,
+.crm-page .crm-benefit-grid > li,
+.crm-page .crm-window,
+.crm-page .crm-window-bar,
+.crm-page .crm-app-sidebar,
+.crm-page .crm-app-services,
+.crm-page .crm-app-main,
+.crm-page .crm-app-chart,
+.crm-page .crm-chart-card,
+.crm-page .crm-feature-visual,
+.crm-page .crm-environment-grid > div,
+.crm-page .crm-industries-visual,
+.crm-page .crm-why-visual,
+.crm-page .crm-security-visual,
+.crm-page .crm-security-zones,
+.crm-page .crm-security-ops,
+.crm-page .crm-security-matrix,
+.crm-page .crm-benefits-visual,
+.crm-page .crm-before,
+.crm-page .crm-after,
+.crm-page .crm-before-console,
+.crm-page .crm-after-card,
+.crm-page .crm-organization-grid,
+.crm-page .crm-org-card,
+.crm-page .crm-org-chart,
+.crm-page .crm-profile-card,
+.crm-page .crm-live-card,
+.crm-page .crm-region,
+.crm-page .crm-product-step,
+.crm-page .crm-donut-card,
+.crm-page .crm-message-card,
+.crm-page .crm-status-row,
+.crm-page .crm-service-block,
+.crm-page .crm-service-visual,
+.crm-page .crm-workflow-process,
+.crm-page .crm-cta-course,
+.crm-page .crm-cta-window {
+  border-color: rgba(255, 255, 255, 0.16);
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.025)),
+    rgba(10, 18, 32, 0.48);
+  color: rgba(255, 255, 255, 0.88);
+  box-shadow:
+    0 30px 80px -30px rgba(0, 0, 0, 0.7),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.crm-page .crm-tab-list {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.crm-page .crm-tab,
+.crm-page .crm-tab:hover {
+  color: rgba(255, 255, 255, 0.72);
+  background: transparent;
+}
+
+.crm-page .crm-tab.is-active {
+  color: var(--crm-cyan);
+  background: rgba(103, 232, 249, 0.12);
+}
+
+.crm-page .crm-btn {
+  border-radius: 999px;
+  padding: 0 1.6rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.crm-page .crm-btn-solid,
+.crm-page .crm-btn-light,
+.crm-page .crm-btn-solid:hover,
+.crm-page .crm-btn-light:hover {
+  color: #0b1220;
+  background: var(--crm-cyan);
+  box-shadow: 0 10px 40px -8px rgba(103, 232, 249, 0.7);
+}
+
+.crm-page .crm-btn-solid:hover,
+.crm-page .crm-btn-light:hover {
+  box-shadow: 0 14px 50px -6px rgba(103, 232, 249, 0.9);
+}
+
+.crm-page .crm-btn-outline,
+.crm-page .crm-btn-quiet,
+.crm-page .crm-btn-outline:hover,
+.crm-page .crm-btn-quiet:hover {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.crm-page .crm-btn-outline:hover,
+.crm-page .crm-btn-quiet:hover {
+  border-color: var(--crm-cyan);
+}
+
+.crm-page .crm-text-cta,
+.crm-page .crm-text-cta:hover,
+.crm-page .crm-related-extra a,
+.crm-page .crm-related-extra a:hover {
+  color: var(--crm-cyan);
+}
+
+.crm-page .crm-btn:focus-visible,
+.crm-page .crm-tab:focus-visible,
+.crm-page .crm-faq-trigger:focus-visible {
+  outline-color: rgba(103, 232, 249, 0.6);
+}
+
+.crm-page .crm-tags li,
+.crm-page .crm-tags.is-light li {
+  border-color: rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.82);
+  font-weight: 500;
+}
+
+.crm-page .crm-hero-keywords span {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.crm-page .crm-hero-badge,
+.crm-page .crm-badge,
+.crm-page .crm-badge.is-cyan,
+.crm-page .crm-badge.is-green,
+.crm-page .crm-badge.is-amber,
+.crm-page .crm-tag.is-cyan,
+.crm-page .crm-tag.is-amber {
+  border-color: rgba(103, 232, 249, 0.24);
+  background: rgba(103, 232, 249, 0.12);
+  color: var(--crm-cyan);
+}
+
+.crm-page .crm-badge-pulse,
+.crm-page .crm-dot,
+.crm-page .crm-dot-green,
+.crm-page .crm-dot-blue,
+.crm-page .crm-dot-violet,
+.crm-page .crm-dot-amber,
+.crm-page .crm-dot-muted {
+  background: var(--crm-cyan);
+  box-shadow: 0 0 0 3px rgba(103, 232, 249, 0.12);
+}
+
+.crm-page .crm-check-item svg,
+.crm-page .crm-text-cta svg,
+.crm-page .crm-related-link svg,
+.crm-page .crm-step-number,
+.crm-page .crm-tab-index,
+.crm-page .crm-industry-icon,
+.crm-page .crm-workflow-icon,
+.crm-page .crm-process-node span,
+.crm-page .crm-faq-number,
+.crm-page .crm-faq-chevron,
+.crm-page .crm-faq-item.is-open .crm-faq-chevron,
+.crm-page .crm-security-list li svg,
+.crm-page .crm-faq-help-icon,
+.crm-page .crm-feature-icon,
+.crm-page .crm-flow-arrow,
+.crm-page .crm-process-arrow,
+.crm-page .crm-eco-arrow,
+.crm-page .crm-benefit-arrow {
+  color: var(--crm-cyan);
+}
+
+.crm-page .crm-faq-trigger,
+.crm-page .crm-faq-trigger:hover {
+  color: #fff;
+}
+
+.crm-page .crm-faq-trigger:hover,
+.crm-page .crm-faq-item.is-open .crm-faq-trigger {
+  color: var(--crm-cyan);
+}
+
+.crm-page .crm-bar,
+.crm-page .crm-mini-bar {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.crm-page .crm-bar-fill.is-cyan,
+.crm-page .crm-bar-fill.is-blue,
+.crm-page .crm-bar-fill.is-green,
+.crm-page .crm-bar-fill.is-violet {
+  background: var(--crm-cyan);
+}
+
+.crm-page .crm-window-dots i,
+.crm-page .crm-window-dots i:nth-child(2),
+.crm-page .crm-window-dots i:nth-child(3) {
+  background: rgba(103, 232, 249, 0.7);
+}
+
+.crm-page .crm-cta-orbit span,
+.crm-page .crm-cta-orbit span:nth-child(2),
+.crm-page .crm-cta-orbit span:nth-child(3),
+.crm-page .crm-cta-orbit span:nth-child(4) {
+  border-color: rgba(103, 232, 249, 0.2);
+}
+
+.crm-page .crm-faq-list {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(103, 232, 249, 0.5) transparent;
+}
+
+.crm-page .crm-faq-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.crm-page .crm-faq-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.crm-page .crm-faq-list::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: rgba(103, 232, 249, 0.45);
+}
+
+.crm-page .crm-hero-bg {
+  background-image:
+    linear-gradient(90deg, rgba(2, 6, 23, 0.94) 0%, rgba(2, 6, 23, 0.74) 45%, rgba(2, 6, 23, 0.32) 100%),
+    url("https://res.cloudinary.com/ugqc5gb8/image/upload/v1795788870/Predictive_Analytics_Model.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.crm-page .crm-hero-inner {
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+}
+
+.crm-page .crm-hero-copy {
+  width: min(100%, 720px);
+  max-width: 720px;
+}
+
+.crm-page .crm-intro-visual {
+  border-color: rgba(103, 232, 249, 0.18);
+  background:transparent;
+  box-shadow:
+    0 30px 80px -30px rgba(0, 0, 0, 0.7),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.crm-page .crm-intro-portal,
+.crm-page .crm-intro-flow,
+.crm-page .crm-intro-activity,
+.crm-page .crm-intro-metrics {
+  border-color: rgba(255, 255, 255, 0.14);
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.02)),
+    rgba(10, 18, 32, 0.45);
+}
+
+.crm-page .crm-intro-banner {
+  border-color: rgba(103, 232, 249, 0.24);
+  background: rgba(103, 232, 249, 0.12);
+}
+
+.crm-page .crm-intro-visual .crm-window-title {
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.crm-page .crm-intro-banner small,
+.crm-page .crm-module-row small,
+.crm-page .crm-workflow-row,
+.crm-page .crm-workflow-row small,
+.crm-page .crm-resource-top,
+.crm-page .crm-resource-top .crm-mono,
+.crm-page .crm-mini-node small {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.crm-page .crm-intro-banner strong,
+.crm-page .crm-module-row > span:first-child,
+.crm-page .crm-workflow-row > span:nth-child(2) {
+  color: #fff;
+}
+
+.crm-page .crm-intro-banner span,
+.crm-page .crm-module-row .crm-mono,
+.crm-page .crm-workflow-icon,
+.crm-page .crm-workflow-icon.is-run {
+  color: var(--crm-cyan);
+}
+
+.crm-page .crm-workflow-icon,
+.crm-page .crm-workflow-icon.is-run {
+  background: rgba(103, 232, 249, 0.14);
+}
+
+.crm-page .crm-intro-flow .crm-mini-node {
+  border-color: rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.crm-page .crm-mini-node-icon,
+.crm-page .crm-mini-node.is-blue .crm-mini-node-icon,
+.crm-page .crm-mini-node.is-green .crm-mini-node-icon,
+.crm-page .crm-mini-node.is-violet .crm-mini-node-icon {
+  background: rgba(103, 232, 249, 0.12);
+  color: var(--crm-cyan);
+}
+
+.crm-page .crm-mini-bar i {
+  background: linear-gradient(90deg, #22d3ee, var(--crm-cyan));
+}
 

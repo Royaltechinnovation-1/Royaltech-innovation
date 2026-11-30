@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Inter } from "next/font/google";
 import {
   ArrowRight,
   Boxes,
@@ -48,7 +49,6 @@ import {
   EnvironmentVisual,
   FeatureVisual,
   FinanceVisual,
-  HeroVisual,
   HrVisual,
   IndustriesVisual,
   IntegrationVisual,
@@ -65,6 +65,8 @@ import {
 } from "./visuals";
 import "./erp-solutions.css";
 
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
+
 const serviceVisuals = {
   "custom-erp-development": <CustomErpVisual />,
   "inventory-management": <InventoryVisual />,
@@ -76,7 +78,7 @@ const serviceVisuals = {
 function Breadcrumbs() {
   return (
     <nav className="erp-breadcrumb" aria-label="Breadcrumb">
-      <div className="erp-container">
+      {/* <div className="erp-container">
         <ol>
           <li><Link href="/">Home</Link></li>
           <li aria-hidden="true">/</li>
@@ -84,7 +86,7 @@ function Breadcrumbs() {
           <li aria-hidden="true">/</li>
           <li aria-current="page">ERP Solutions</li>
         </ol>
-      </div>
+      </div> */}
     </nav>
   );
 }
@@ -122,12 +124,11 @@ function Hero() {
             <span><Check size={14} /> Inventory, finance, HR, procurement and supply chain workflows</span>
           </div>
         </div>
-        <HeroVisual />
       </div>
-      <div className="erp-container erp-hero-bottom">
+      {/* <div className="erp-container erp-hero-bottom">
         <span className="erp-scroll-cue"><i /> Scroll to explore</span>
         <span>ERP Software Development · Business Management Software · Enterprise Resource Planning</span>
-      </div>
+      </div> */}
     </section>
   );
 }
@@ -544,8 +545,8 @@ function Benefits() {
         />
         <div data-reveal><BenefitsVisual /></div>
         <ul className="erp-benefit-grid" data-reveal>
-          {benefits.map((benefit) => (
-            <li key={benefit.title}><CheckItem><strong>{benefit.title}</strong> — {benefit.text}</CheckItem></li>
+          {benefits.map((benefit,idx) => (
+           <CheckItem key={idx}><strong>{benefit.title}</strong> — {benefit.text}</CheckItem>
           ))}
         </ul>
       </div>
@@ -639,7 +640,7 @@ function FinalCta() {
 
 export default function ErpSolutionsPage() {
   return (
-    <div className="erp-page">
+    <div className={`erp-page ${inter.variable}`}>
       <ScrollReveal />
       <Breadcrumbs />
       <Hero />

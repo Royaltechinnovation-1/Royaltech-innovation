@@ -3,6 +3,7 @@
 import { OpenFormButton } from "@/components/FormModal";
 import Image from "next/image";
 import { useState } from "react";
+import "./FAQ.css";
 
 const items = [
   {
@@ -129,9 +130,11 @@ export default function FAQ() {
           // src="https://res.cloudinary.com/ugqc5gb8/image/upload/v1794488358/FAQ_2.png"
           src="/home-services/FAQ 21.png"
           alt="RoyalTech Innovation laptop with brand logo and technology icons"
-          fill
+          width={800}
+          height={600}
           sizes="(max-width: 980px) 100vw, 50vw"
           className="faq-image"
+          style={{ objectFit: "contain" }}
         />
       </div>
     </section>

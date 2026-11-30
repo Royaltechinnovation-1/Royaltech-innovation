@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Inter } from "next/font/google";
 import {
   ArrowRight,
   Check,
@@ -49,7 +50,6 @@ import {
   CustomerVisual,
   EnvironmentVisual,
   FeatureVisual,
-  HeroVisual,
   IndustriesVisual,
   IntegrationEcosystemVisual,
   IntroVisual,
@@ -63,6 +63,8 @@ import {
 } from "./visuals";
 import "./crm-development.css";
 
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
+
 const serviceVisuals = {
   "custom-crm-development": <CustomCrmVisual />,
   "sales-management-systems": <SalesVisual />,
@@ -74,7 +76,7 @@ const serviceVisuals = {
 function Breadcrumbs() {
   return (
     <nav className="crm-breadcrumb" aria-label="Breadcrumb">
-      <div className="crm-container">
+      {/* <div className="crm-container">
         <ol>
           <li><Link href="/">Home</Link></li>
           <li aria-hidden="true">/</li>
@@ -82,7 +84,7 @@ function Breadcrumbs() {
           <li aria-hidden="true">/</li>
           <li aria-current="page">CRM Development</li>
         </ol>
-      </div>
+      </div> */}
     </nav>
   );
 }
@@ -120,12 +122,8 @@ function Hero() {
             <span><Check size={14} /> Leads, sales pipelines, customers and workflow automation</span>
           </div>
         </div>
-        <HeroVisual />
       </div>
-      <div className="crm-container crm-hero-bottom">
-        <span className="crm-scroll-cue"><i /> Scroll to explore</span>
-        <span>CRM Software Development · Sales Management Systems · Customer Relationship Management</span>
-      </div>
+
     </section>
   );
 }
@@ -323,7 +321,7 @@ function DashboardsAnalytics() {
             />
             <TagList items={analyticsItems} light />
             <PrimaryCta service="CRM Dashboard Development" source="crm-analytics">Build a CRM dashboard</PrimaryCta>
-            <p className="crm-note-light">All figures shown in the dashboard mockup are illustrative sample data.</p>
+            {/* <p className="crm-note-light">All figures shown in the dashboard mockup are illustrative sample data.</p> */}
           </div>
           <div data-reveal><AnalyticsVisual /></div>
         </div>
@@ -453,7 +451,7 @@ function Process() {
         <ol className="crm-process-timeline" data-reveal>
           {processSteps.map((step) => (
             <li className="crm-process-step" key={step.number}>
-              <div className="crm-process-node"><span>{step.number}</span></div>
+              {/* <div className="crm-process-node"><span>{step.number}</span></div> */}
               <ProcessMiniVisual kind={step.visual} />
               <h3>{step.title}</h3>
               <p>{step.text}</p>
@@ -540,8 +538,8 @@ function Benefits() {
         />
         <div data-reveal><BenefitsVisual /></div>
         <ul className="crm-benefit-grid" data-reveal>
-          {benefits.map((benefit) => (
-            <li key={benefit.title}><CheckItem><strong>{benefit.title}</strong> — {benefit.text}</CheckItem></li>
+          {benefits.map((benefit,idx) => (
+            <CheckItem key={idx}><strong>{benefit.title}</strong> — {benefit.text}</CheckItem>
           ))}
         </ul>
       </div>
@@ -635,7 +633,7 @@ function FinalCta() {
 
 export default function CrmDevelopmentPage() {
   return (
-    <div className="crm-page">
+    <div className={`crm-page ${inter.variable}`}>
       <ScrollReveal />
       <Breadcrumbs />
       <Hero />
