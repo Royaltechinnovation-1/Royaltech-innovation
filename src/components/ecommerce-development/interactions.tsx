@@ -88,7 +88,7 @@ export function TabShowcase({
             aria-selected={active === index}
             aria-controls={`${baseId}-panel-${index}`}
             tabIndex={active === index ? 0 : -1}
-            className={active === index ? "is-active" : undefined}
+            className={`ec-tab${active === index ? " is-active" : ""}`}
             onClick={() => setActive(index)}
             onKeyDown={(event) => onKeyDown(event, index)}
           >

@@ -1,10 +1,7 @@
 "use client";
 
-import Image from "next/image";
-import { useEffect, useRef, useState } from "react";
-import { FaArrowLeftLong, FaArrowRightLong } from "react-icons/fa6";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { EffectCards } from "swiper/modules";
+import { EffectCards, Autoplay } from "swiper/modules";
 
 import "swiper/css";
 import "swiper/css/effect-cards";
@@ -156,47 +153,12 @@ const reviewImages: Review[] = [
 ];
 
 export default function Testimonials() {
-  const testimonialsRef = useRef<HTMLDivElement>(null);
-  const [canScrollLeft, setCanScrollLeft] = useState(false);
-  const [canScrollRight, setCanScrollRight] = useState(true);
-
-  const updateScrollState = () => {
-    const element = testimonialsRef.current;
-    if (!element) return;
-
-    setCanScrollLeft(element.scrollLeft > 0);
-    setCanScrollRight(
-      element.scrollLeft + element.clientWidth < element.scrollWidth - 1,
-    );
-  };
-
-  useEffect(() => {
-    updateScrollState();
-    const element = testimonialsRef.current;
-    if (!element) return;
-
-    element.addEventListener("scroll", updateScrollState, { passive: true });
-    window.addEventListener("resize", updateScrollState);
-    return () => {
-      element.removeEventListener("scroll", updateScrollState);
-      window.removeEventListener("resize", updateScrollState);
-    };
-  }, []);
-
-  const scrollTestimonials = (direction: number) => {
-    const element = testimonialsRef.current;
-    element?.scrollBy({
-      left: direction * (element.clientWidth * 0.7),
-      behavior: "smooth",
-    });
-  };
-
   return (
-    <section className="testimonials" id="testimonials">
+    <section className="testimonials" id="reviews" aria-labelledby="testimonials-heading">
       <div className="testimonials-shell">
         <div className="testimonials-head">
           <p className="testimonials-label">Testimonials</p>
-          <h2>What Our Clients Say About RoyalTech Innovation</h2>
+          <h2 id="testimonials-heading">What Our Clients Say About RoyalTech Innovation</h2>
           <p className="testimonials-intro">
             Explore genuine client reviews and experiences with RoyalTech Innovation.
             Discover how our website development, custom software development,
@@ -209,42 +171,55 @@ export default function Testimonials() {
           <Swiper
             effect="cards"
             grabCursor={true}
-            modules={[EffectCards]}
+            modules={[EffectCards, Autoplay]}
+            autoplay={{
+              delay: 3500,
+              disableOnInteraction: false,
+              pauseOnMouseEnter: true,
+            }}
+            cardsEffect={{
+              perSlideOffset: 9,
+              perSlideRotate: 2.5,
+              rotate: true,
+              slideShadows: false,
+            }}
             className="mySwiper"
           >
-            {reviewImages.map((review,idx) => (
+            {reviewImages.map((review, idx) => (
               <SwiperSlide key={idx}>
                 <div className="swiper-review-card">
-                  <span className="review-stars">
-                    {"★".repeat(review.rating || 5)}
-                  </span>
+                  <div className="review-content-top">
+                    <span
+                      className="review-stars"
+                      role="img"
+                      aria-label={`${review.rating || 5} out of 5 stars`}
+                    >
+                      {"★".repeat(review.rating || 5)}
+                    </span>
 
-                  <p className="review-details">
-                    {review.details}
-                  </p>
+                    <p className="review-details">
+                      {review.details}
+                    </p>
 
-                  <p className="review-description">
-                    {review.reviewText}
-                  </p>
+                    <p className="review-description">
+                      {review.reviewText}
+                    </p>
+                  </div>
 
                   <div className="testimonial-bottom">
                     <div className="testimonial-avatar-fallback">
                       {review.name?.charAt(0).toUpperCase() || "?"}
                     </div>
                     <div className="testimonial-client">
-
-                    <h3>{review.name}</h3>
-                    <p>{review.position}</p>
+                      <h3>{review.name}</h3>
+                      <p>{review.position}</p>
                     </div>
                   </div>
-
-
                 </div>
               </SwiperSlide>
             ))}
           </Swiper>
         </div>
-
       </div>
     </section>
   );

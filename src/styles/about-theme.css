@@ -7,13 +7,14 @@
   }
 }
 .about-theme .ae {
-  --ae-wide: min(1680px, calc(100% - clamp(1.25rem, 4vw, 5rem)));
+  --ae-wide: min(2200px, calc(100% - clamp(1.5rem, 3.5vw, 7rem)));
   background: #0f172a;
   color: #e2e8f0;
   padding: 0
 }
 .about-theme .ae-beliefs, .about-theme .ae-team {
-  width: var(--ae-wide);
+  width: 100%;
+  max-width: 2200px;
   margin: 0 auto
 }
 .about-theme .ae-hero {
@@ -51,10 +52,30 @@
 .about-theme .ae-hero-inner {
   z-index: 1;
   position: relative;
-  max-width: 1400px;
+  max-width: 2200px;
   margin: 0px auto;
   width: 100%;
-  padding: 0 var(--page-pad)
+  padding-inline: 0.75rem
+}
+@media (min-width: 640px) {
+  .about-theme .ae-hero-inner {
+    padding-inline: 1rem
+  }
+}
+@media (min-width: 768px) {
+  .about-theme .ae-hero-inner {
+    padding-inline: 1.5rem
+  }
+}
+@media (min-width: 1280px) {
+  .about-theme .ae-hero-inner {
+    padding-inline: 2.5rem
+  }
+}
+@media (min-width: 1920px) {
+  .about-theme .ae-hero-inner {
+    padding-inline: 3.5rem
+  }
 }
 .about-theme .ae-hero h1 {
   max-width: 13ch;
@@ -214,8 +235,30 @@
 }
 .about-theme .ae-beliefs {
   padding-top: 4.5rem;
-  max-width: 1400px;
-  margin: 0px auto
+  max-width: 2200px;
+  width: 100%;
+  margin: 0px auto;
+  padding-inline: 0.75rem
+}
+@media (min-width: 640px) {
+  .about-theme .ae-beliefs {
+    padding-inline: 1rem
+  }
+}
+@media (min-width: 768px) {
+  .about-theme .ae-beliefs {
+    padding-inline: 1.5rem
+  }
+}
+@media (min-width: 1280px) {
+  .about-theme .ae-beliefs {
+    padding-inline: 2.5rem
+  }
+}
+@media (min-width: 1920px) {
+  .about-theme .ae-beliefs {
+    padding-inline: 3.5rem
+  }
 }
 .about-theme .ae-mission+.ae-beliefs {
   padding-top: 5rem
@@ -330,7 +373,29 @@
 }
 .about-theme .ae-team-wrap {
   margin: 0 auto;
-  max-width: 1400px
+  max-width: 2200px;
+  width: 100%;
+  padding-inline: 0.75rem
+}
+@media (min-width: 640px) {
+  .about-theme .ae-team-wrap {
+    padding-inline: 1rem
+  }
+}
+@media (min-width: 768px) {
+  .about-theme .ae-team-wrap {
+    padding-inline: 1.5rem
+  }
+}
+@media (min-width: 1280px) {
+  .about-theme .ae-team-wrap {
+    padding-inline: 2.5rem
+  }
+}
+@media (min-width: 1920px) {
+  .about-theme .ae-team-wrap {
+    padding-inline: 3.5rem
+  }
 }
 .about-theme .ae-team-band .ae-center h2 {
   max-width: none;
@@ -411,13 +476,34 @@
   pointer-events: none
 }
 .about-theme .ae-goals-shell {
-  width: min(var(--ae-wide), calc(100% - clamp(1.25rem, 4vw, 5rem)));
+  width: 100%;
   margin: 0 auto;
   display: grid;
   grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.35fr);
   gap: clamp(1.75rem, 4vw, 3.5rem);
   align-items: center;
-  max-width: 1400px
+  max-width: 2200px;
+  padding-inline: 0.75rem
+}
+@media (min-width: 640px) {
+  .about-theme .ae-goals-shell {
+    padding-inline: 1rem
+  }
+}
+@media (min-width: 768px) {
+  .about-theme .ae-goals-shell {
+    padding-inline: 1.5rem
+  }
+}
+@media (min-width: 1280px) {
+  .about-theme .ae-goals-shell {
+    padding-inline: 2.5rem
+  }
+}
+@media (min-width: 1920px) {
+  .about-theme .ae-goals-shell {
+    padding-inline: 3.5rem
+  }
 }
 .about-theme .ae-goals-label {
   display: inline-flex;
@@ -840,7 +926,29 @@
 }
 .about-theme .ax-inner {
   margin: 0 auto;
-  max-width: 1400px
+  max-width: 2200px;
+  width: 100%;
+  padding-inline: 0.75rem
+}
+@media (min-width: 640px) {
+  .about-theme .ax-inner {
+    padding-inline: 1rem
+  }
+}
+@media (min-width: 768px) {
+  .about-theme .ax-inner {
+    padding-inline: 1.5rem
+  }
+}
+@media (min-width: 1280px) {
+  .about-theme .ax-inner {
+    padding-inline: 2.5rem
+  }
+}
+@media (min-width: 1920px) {
+  .about-theme .ax-inner {
+    padding-inline: 3.5rem
+  }
 }
 .about-theme .ax-heading {
   max-width: 42rem;
@@ -1081,8 +1189,32 @@
 }
 .about-theme .ax-session {
   margin: 0;
-  padding: clamp(2.4rem, 5vw, 3.5rem) clamp(1.25rem, 4vw, 2.5rem) clamp(2.8rem, 6vw, 4rem);
+  padding: clamp(2.4rem, 5vw, 3.5rem) 0.75rem clamp(2.8rem, 6vw, 4rem);
   background: #0f172a
+}
+@media (min-width: 640px) {
+  .about-theme .ax-session {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+@media (min-width: 768px) {
+  .about-theme .ax-session {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+@media (min-width: 1280px) {
+  .about-theme .ax-session {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
+@media (min-width: 1920px) {
+  .about-theme .ax-session {
+    padding-left: 3.5rem;
+    padding-right: 3.5rem;
+  }
 }
 .about-theme .ax-session-card {
   margin: 0 auto;
@@ -1095,7 +1227,8 @@
   background: #0f172a;
   border: 1px solid rgba(148, 163, 184, 0.22);
   box-shadow: 0 12px 36px rgba(103, 232, 249, 0.06);
-  max-width: 1400px
+  max-width: 2200px;
+  width: 100%
 }
 .about-theme .ax-session-label {
   margin: 0 0 0.75rem;
@@ -1225,11 +1358,12 @@
 }
 .about-theme .team-section {
   width: 100%;
-  padding: 30px 5%;
-  background: #0f172a
+  padding: 30px 0;
+  background: transparent
 }
 .about-theme .team-container {
-  max-width: 1500px;
+  max-width: 100%;
+  width: 100%;
   margin: 0 auto
 }
 .about-theme .team-heading {

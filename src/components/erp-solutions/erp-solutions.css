@@ -1,20 +1,20 @@
 ﻿/* ERP Solutions landing page — RoyalTech Innovation */
 .erp-page {
-  --erp-navy: #061729;
-  --erp-navy-2: #0a2743;
-  --erp-navy-3: #0f3c5f;
-  --erp-cyan: #25c8e8;
-  --erp-cyan-bright: #6ee7f7;
-  --erp-blue: #3e7bff;
-  --erp-violet: #8b6cf5;
-  --erp-green: #4dd9a8;
-  --erp-amber: #ffc46b;
-  --erp-ink: #0a1e32;
-  --erp-body: #51677e;
-  --erp-line: #dce7ef;
-  --erp-soft: #f2f7fa;
-  --erp-bg: #f8fbfd;
-  --erp-shadow: 0 20px 55px rgba(7, 28, 50, 0.11);
+  --erp-navy: #020617;
+  --erp-navy-2: #0a1220;
+  --erp-navy-3: #13243a;
+  --erp-cyan: #67e8f9;
+  --erp-cyan-bright: #a5f3fc;
+  --erp-blue: #67e8f9;
+  --erp-violet: #67e8f9;
+  --erp-green: #67e8f9;
+  --erp-amber: #67e8f9;
+  --erp-ink: #ffffff;
+  --erp-body: rgba(255, 255, 255, 0.78);
+  --erp-line: rgba(255, 255, 255, 0.18);
+  --erp-soft: rgba(255, 255, 255, 0.05);
+  --erp-bg: #020617;
+  --erp-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.7);
   position: relative;
   isolation: isolate;
   overflow: clip;
@@ -10080,6 +10080,380 @@
   .erp-cta-window-one { left: -4%; }
   .erp-cta-window-two { right: -6%; }
   .erp-cta-window-three { left: 4%; }
+}
+
+/* ---------- Home-aligned dark glass theme ---------- */
+.erp-page {
+  color-scheme: dark;
+  font-family: var(--font-inter), Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--erp-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+.erp-page ::selection {
+  background: rgba(103, 232, 249, 0.35);
+}
+
+.erp-page .erp-breadcrumb,
+.erp-page .erp-hero,
+.erp-page .erp-section,
+.erp-page .erp-section.is-dark,
+.erp-page .erp-final-cta {
+  color: #fff;
+  background:
+    radial-gradient(circle at 12% 10%, rgba(103, 232, 249, 0.08), transparent 30%),
+    radial-gradient(circle at 88% 84%, rgba(103, 232, 249, 0.06), transparent 32%),
+    linear-gradient(145deg, rgba(2, 6, 23, 0.96), rgba(10, 18, 32, 0.9));
+}
+
+.erp-page .erp-hero-bg,
+.erp-page .erp-cta-bg,
+.erp-page .erp-section.is-dark::before,
+.erp-page .erp-hero-gridlines {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+}
+
+.erp-page h1,
+.erp-page h2 {
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+}
+
+.erp-page h3,
+.erp-page h4 {
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.erp-page p,
+.erp-page li {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.erp-page strong,
+.erp-page b {
+  color: #fff;
+}
+
+.erp-page a {
+  color: inherit;
+}
+
+.erp-page .erp-eyebrow,
+.erp-page .erp-eyebrow.is-light {
+  color: var(--erp-cyan);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+}
+
+.erp-page .erp-eyebrow::before {
+  background: currentColor;
+}
+
+.erp-page .erp-section-heading p,
+.erp-page .erp-section-heading.is-light p,
+.erp-page .erp-intro-copy > p,
+.erp-page .erp-feature-copy > p,
+.erp-page .erp-environment-copy > p,
+.erp-page .erp-workflow-step p,
+.erp-page .erp-process-step p,
+.erp-page .erp-industry-row p,
+.erp-page .erp-security-list li,
+.erp-page .erp-industries-aside .erp-check-item,
+.erp-page .erp-benefit-grid .erp-check-item,
+.erp-page .erp-faq-help p,
+.erp-page .erp-faq-panel p,
+.erp-page .erp-related-link small,
+.erp-page .erp-final-cta-copy > p,
+.erp-page .erp-panel-label,
+.erp-page .erp-metric-label,
+.erp-page .erp-metric-note,
+.erp-page .erp-resource-top,
+.erp-page .erp-status-line,
+.erp-page .erp-flow-step,
+.erp-page .erp-float-row,
+.erp-page .erp-module-row,
+.erp-page .erp-student-row,
+.erp-page .erp-app-table-row,
+.erp-page .erp-eco-part,
+.erp-page .erp-integration-node small,
+.erp-page .erp-illustration-note,
+.erp-page .erp-note,
+.erp-page .erp-note-light {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.erp-page .erp-service-copy h3,
+.erp-page .erp-workflow-step h3,
+.erp-page .erp-process-step h3,
+.erp-page .erp-industry-row h3,
+.erp-page .erp-faq-help h3,
+.erp-page .erp-related-link span,
+.erp-page .erp-mini-node strong,
+.erp-page .erp-eco-node span,
+.erp-page .erp-integration-node strong,
+.erp-page .erp-product-step strong,
+.erp-page .erp-region strong,
+.erp-page .erp-metric strong,
+.erp-page .erp-benefit-grid strong {
+  color: #fff;
+}
+
+.erp-page .erp-section-foot-cta,
+.erp-page .erp-section-foot-cta-dark,
+.erp-page .erp-intro-points,
+.erp-page .erp-tabs,
+.erp-page .erp-tab-list,
+.erp-page .erp-feature-metric,
+.erp-page .erp-environment-dashboard,
+.erp-page .erp-workflow-step,
+.erp-page .erp-process-step,
+.erp-page .erp-industry-row,
+.erp-page .erp-industries-aside,
+.erp-page .erp-faq-help,
+.erp-page .erp-faq-item,
+.erp-page .erp-related-link,
+.erp-page .erp-integration-highlight,
+.erp-page .erp-integration-visual,
+.erp-page .erp-integration-node,
+.erp-page .erp-integration-foot,
+.erp-page .erp-security-highlight,
+.erp-page .erp-ecosystem-visual,
+.erp-page .erp-eco-node,
+.erp-page .erp-eco-window,
+.erp-page .erp-tech-card,
+.erp-page .erp-why-item,
+.erp-page .erp-benefit-grid > li,
+.erp-page .erp-window,
+.erp-page .erp-window-bar,
+.erp-page .erp-app-sidebar,
+.erp-page .erp-app-services,
+.erp-page .erp-app-main,
+.erp-page .erp-app-chart,
+.erp-page .erp-chart-card,
+.erp-page .erp-feature-visual,
+.erp-page .erp-environment-grid > div,
+.erp-page .erp-industries-visual,
+.erp-page .erp-why-visual,
+.erp-page .erp-security-visual,
+.erp-page .erp-security-zones,
+.erp-page .erp-security-ops,
+.erp-page .erp-security-matrix,
+.erp-page .erp-benefits-visual,
+.erp-page .erp-before,
+.erp-page .erp-after,
+.erp-page .erp-before-console,
+.erp-page .erp-after-card,
+.erp-page .erp-organization-grid,
+.erp-page .erp-org-card,
+.erp-page .erp-org-chart,
+.erp-page .erp-profile-card,
+.erp-page .erp-live-card,
+.erp-page .erp-region,
+.erp-page .erp-product-step,
+.erp-page .erp-donut-card,
+.erp-page .erp-message-card,
+.erp-page .erp-status-row,
+.erp-page .erp-service-block,
+.erp-page .erp-service-visual,
+.erp-page .erp-workflow-process,
+.erp-page .erp-cta-course,
+.erp-page .erp-cta-window {
+  border-color: rgba(255, 255, 255, 0.16);
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.025)),
+    rgba(10, 18, 32, 0.48);
+  color: rgba(255, 255, 255, 0.88);
+  box-shadow:
+    0 30px 80px -30px rgba(0, 0, 0, 0.7),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.erp-page .erp-tab-list {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.erp-page .erp-tab,
+.erp-page .erp-tab:hover {
+  color: rgba(255, 255, 255, 0.72);
+  background: transparent;
+}
+
+.erp-page .erp-tab.is-active {
+  color: var(--erp-cyan);
+  background: rgba(103, 232, 249, 0.12);
+}
+
+.erp-page .erp-btn {
+  border-radius: 999px;
+  padding: 0 1.6rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.erp-page .erp-btn-solid,
+.erp-page .erp-btn-light,
+.erp-page .erp-btn-solid:hover,
+.erp-page .erp-btn-light:hover {
+  color: #0b1220;
+  background: var(--erp-cyan);
+  box-shadow: 0 10px 40px -8px rgba(103, 232, 249, 0.7);
+}
+
+.erp-page .erp-btn-solid:hover,
+.erp-page .erp-btn-light:hover {
+  box-shadow: 0 14px 50px -6px rgba(103, 232, 249, 0.9);
+}
+
+.erp-page .erp-btn-outline,
+.erp-page .erp-btn-quiet,
+.erp-page .erp-btn-outline:hover,
+.erp-page .erp-btn-quiet:hover {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.erp-page .erp-btn-outline:hover,
+.erp-page .erp-btn-quiet:hover {
+  border-color: var(--erp-cyan);
+}
+
+.erp-page .erp-text-cta,
+.erp-page .erp-text-cta:hover,
+.erp-page .erp-related-extra a,
+.erp-page .erp-related-extra a:hover,
+.erp-page .erp-final-contact a:hover {
+  color: var(--erp-cyan);
+}
+
+.erp-page .erp-btn:focus-visible,
+.erp-page .erp-tab:focus-visible,
+.erp-page .erp-faq-trigger:focus-visible {
+  outline-color: rgba(103, 232, 249, 0.6);
+}
+
+.erp-page .erp-tags li,
+.erp-page .erp-tags.is-light li {
+  border-color: rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.82);
+  font-weight: 500;
+}
+
+.erp-page .erp-hero-keywords span {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.erp-page .erp-hero-badge,
+.erp-page .erp-badge,
+.erp-page .erp-badge.is-cyan,
+.erp-page .erp-badge.is-green,
+.erp-page .erp-badge.is-amber,
+.erp-page .erp-tag.is-cyan,
+.erp-page .erp-tag.is-amber {
+  border-color: rgba(103, 232, 249, 0.24);
+  background: rgba(103, 232, 249, 0.12);
+  color: var(--erp-cyan);
+}
+
+.erp-page .erp-badge-pulse,
+.erp-page .erp-dot,
+.erp-page .erp-dot-green,
+.erp-page .erp-dot-blue,
+.erp-page .erp-dot-violet,
+.erp-page .erp-dot-amber,
+.erp-page .erp-dot-muted {
+  background: var(--erp-cyan);
+  box-shadow: 0 0 0 3px rgba(103, 232, 249, 0.12);
+}
+
+.erp-page .erp-check-item svg,
+.erp-page .erp-text-cta svg,
+.erp-page .erp-related-link svg,
+.erp-page .erp-step-number,
+.erp-page .erp-tab-index,
+.erp-page .erp-industry-icon,
+.erp-page .erp-workflow-icon,
+.erp-page .erp-process-node span,
+.erp-page .erp-faq-number,
+.erp-page .erp-faq-chevron,
+.erp-page .erp-faq-item.is-open .erp-faq-chevron,
+.erp-page .erp-security-list li svg,
+.erp-page .erp-security-copy .erp-security-highlight svg,
+.erp-page .erp-faq-help-icon,
+.erp-page .erp-feature-icon,
+.erp-page .erp-flow-arrow,
+.erp-page .erp-process-arrow,
+.erp-page .erp-eco-arrow,
+.erp-page .erp-benefit-arrow,
+.erp-page .erp-integration-highlight svg {
+  color: var(--erp-cyan);
+}
+
+.erp-page .erp-faq-trigger,
+.erp-page .erp-faq-trigger:hover {
+  color: #fff;
+}
+
+.erp-page .erp-faq-trigger:hover,
+.erp-page .erp-faq-item.is-open .erp-faq-trigger {
+  color: var(--erp-cyan);
+}
+
+.erp-page .erp-bar,
+.erp-page .erp-mini-bar {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.erp-page .erp-bar-fill.is-cyan,
+.erp-page .erp-bar-fill.is-blue,
+.erp-page .erp-bar-fill.is-green,
+.erp-page .erp-bar-fill.is-violet {
+  background: var(--erp-cyan);
+}
+
+.erp-page .erp-window-dots i,
+.erp-page .erp-window-dots i:nth-child(2),
+.erp-page .erp-window-dots i:nth-child(3) {
+  background: rgba(103, 232, 249, 0.7);
+}
+
+.erp-page .erp-cta-orbit span,
+.erp-page .erp-cta-orbit span:nth-child(2),
+.erp-page .erp-cta-orbit span:nth-child(3),
+.erp-page .erp-cta-orbit span:nth-child(4) {
+  border-color: rgba(103, 232, 249, 0.2);
+}
+
+.erp-page .erp-workflow-step:not(:last-child)::after {
+  color: rgba(103, 232, 249, 0.5);
+}
+
+.erp-page .erp-hero-bg {
+  background-image:
+    linear-gradient(90deg, rgba(2, 6, 23, 0.94) 0%, rgba(2, 6, 23, 0.74) 45%, rgba(2, 6, 23, 0.32) 100%),
+    url("https://res.cloudinary.com/ugqc5gb8/image/upload/v1795790666/Business_finance_chart_of_digital_profit_global_stock_market_and_investment_economy_financial_banking_data_graph_or_growth_price_trading_money_forex_on_technology_background_with_statistics_diagram____Premium_Photo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.erp-page .erp-hero-inner {
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+}
+
+.erp-page .erp-hero-copy {
+  width: min(100%, 960px);
+  max-width: 960px;
 }
 
 

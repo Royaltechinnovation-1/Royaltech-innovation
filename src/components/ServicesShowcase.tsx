@@ -1,6 +1,7 @@
 "use client";
 
 import { useFormModal } from "@/components/FormModal";
+import Image from "next/image";
 import {
   FAQ_ITEMS,
   SERVICES,
@@ -278,7 +279,6 @@ const DIFFERENTIATORS = [
 const PROCESS_STEPS = [
   {
     n: "01",
-    when: "Week 1–2",
     title: "Discovery & Technical Architecture",
     text: "Stakeholder workshops, workflow audits, system architecture diagrams, data schema modeling, and ROI milestone mapping.",
     topClass: "tw:border-t-cyanGlow",
@@ -286,7 +286,6 @@ const PROCESS_STEPS = [
   },
   {
     n: "02",
-    when: "Week 2–4",
     title: "UI/UX Prototyping & Validation",
     text: "Interactive Figma prototypes, user flow validation, design token systems, and early stakeholder usability sign-off.",
     topClass: "tw:border-t-cyanGlow/70",
@@ -294,7 +293,6 @@ const PROCESS_STEPS = [
   },
   {
     n: "03",
-    when: "Sprints",
     title: "Agile Engineering & AI Training",
     text: "Full-stack development, RAG/LLM fine-tuning, API orchestration, and bi-weekly live sprint releases on staging servers.",
     topClass: "tw:border-t-warmGold",
@@ -302,7 +300,6 @@ const PROCESS_STEPS = [
   },
   {
     n: "04",
-    when: "Pre-Launch",
     title: "QA Testing, Security & Optimization",
     text: "Automated E2E testing, penetration audits, AI hallucination guardrails, and sub-second latency tuning.",
     topClass: "tw:border-t-cyanGlow/70",
@@ -310,7 +307,6 @@ const PROCESS_STEPS = [
   },
   {
     n: "05",
-    when: "Ongoing",
     title: "Cloud Deployment & 24/7 Support",
     text: "Zero-downtime CI/CD launch, team onboarding documentation, real-time telemetry, and proactive SLA maintenance.",
     topClass: "tw:border-t-warmGold",
@@ -544,9 +540,18 @@ export default function ServicesShowcase({ rootClass = "" }: { rootClass?: strin
     <div className={rootClassName}>
       {/* ==================== HERO ==================== */}
       <section className="svx-hero tw:relative svx-ambient-grid tw:border-b tw:border-white/10">
+        <Image
+          src="/svc-mock-hero.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="svx-hero-bg"
+        />
+        <div className="svx-hero-shade" aria-hidden="true" />
         <div className="svx-wrap">
-          <div className="svx-measure-lg tw:mx-auto tw:text-center">
-            <div className="tw:inline-flex tw:flex-wrap tw:justify-center tw:items-center tw:gap-2.5 tw:px-4 tw:py-1.5 tw:rounded-full tw:bg-white/[0.04] tw:border tw:border-cyanGlow/30 tw:mb-7">
+          <div className="svx-measure-lg tw:text-left">
+            <div className="tw:inline-flex tw:flex-wrap tw:items-center tw:gap-2.5 tw:px-4 tw:py-1.5 tw:rounded-full tw:bg-white/[0.04] tw:border tw:border-cyanGlow/30 tw:mb-7">
               <span className="tw:w-2 tw:h-2 tw:rounded-full tw:bg-cyanGlow tw:animate-pulse" />
               <span className="tw:text-xs tw:font-semibold tw:tracking-widest tw:uppercase tw:text-cyanGlow">
                 RoyalTech Innovation
@@ -564,13 +569,13 @@ export default function ServicesShowcase({ rootClass = "" }: { rootClass?: strin
               </span>
             </h1>
 
-            <p className="tw:mt-6 svx-lead tw:text-slate-300/90 svx-measure-md tw:mx-auto tw:leading-relaxed tw:font-normal">
+            <p className="tw:mt-6 svx-lead tw:text-slate-300/90 svx-measure-md tw:leading-relaxed tw:font-normal">
               From bespoke web & mobile platforms to autonomous AI agents and enterprise SaaS
               architecture, we engineer high-velocity software that automates workflows and
               unlocks measurable revenue growth.
             </p>
 
-            <div className="tw:mt-10 tw:flex tw:flex-col tw:sm:flex-row tw:items-center tw:justify-center tw:gap-4">
+            <div className="tw:mt-10 tw:flex tw:flex-col tw:sm:flex-row tw:items-center tw:justify-start tw:gap-4">
               <button
                 type="button"
                 onClick={() => openQuote("Project Quote Request")}
@@ -589,9 +594,9 @@ export default function ServicesShowcase({ rootClass = "" }: { rootClass?: strin
               </button>
             </div>
 
-            <div className="tw:mt-14 tw:grid tw:grid-cols-2 tw:md:grid-cols-4 tw:gap-4 svx-measure-lg tw:mx-auto">
+            <div className="tw:mt-14 tw:grid tw:grid-cols-2 tw:md:grid-cols-4 tw:gap-4 svx-measure-lg">
               {HERO_METRICS.map((m) => (
-                <div key={m.label} className="svx-glass-panel tw:rounded-2xl tw:p-4 tw:text-center">
+                <div key={m.label} className="svx-glass-panel tw:rounded-2xl tw:p-4 tw:text-left">
                   <div className="svx-display tw:font-extrabold tw:text-2xl tw:sm:text-3xl tw:text-white">
                     {m.value}
                     <span className={m.suffixClass}>{m.suffix}</span>
@@ -805,9 +810,7 @@ export default function ServicesShowcase({ rootClass = "" }: { rootClass?: strin
                   <span className={`${step.numClass} svx-display tw:font-extrabold tw:text-2xl`}>
                     {step.n}
                   </span>
-                  <span className="tw:text-[11px] tw:px-2.5 tw:py-0.5 tw:rounded-full tw:bg-white/5 tw:text-slate-400">
-                    {step.when}
-                  </span>
+               
                 </div>
                 <h3 className="svx-display tw:font-bold tw:text-base tw:text-white tw:mb-2">{step.title}</h3>
                 <p className="tw:text-xs tw:text-slate-400 tw:leading-relaxed">{step.text}</p>
@@ -1055,8 +1058,8 @@ export default function ServicesShowcase({ rootClass = "" }: { rootClass?: strin
 
       {/* ==================== FAQ ==================== */}
       <section className="svx-section tw:border-t tw:border-white/10">
-        <div className="svx-wrap-narrow">
-          <div className="tw:text-center tw:mb-12">
+        <div className="svx-wrap">
+          <div className="tw:text-center tw:mb-8 tw:sm:mb-12">
             <div className="tw:inline-flex tw:items-center tw:gap-2 tw:text-cyanGlow tw:text-xs tw:font-bold tw:uppercase tw:tracking-widest tw:mb-2">
               <Ico name="circle-question" />
               <span>Answers & Transparency</span>
@@ -1070,43 +1073,56 @@ export default function ServicesShowcase({ rootClass = "" }: { rootClass?: strin
             </p>
           </div>
 
-          <div className="tw:space-y-3.5">
-            {FAQ_ITEMS.map((item, index) => {
-              const open = openFaq.includes(index);
-              return (
-                <div
-                  key={item.q}
-                  className="svx-glass-panel tw:rounded-2xl tw:border tw:border-white/10 tw:overflow-hidden"
-                >
-                  <button
-                    type="button"
-                    aria-expanded={open}
-                    aria-controls={`svx-faq-${index}`}
-                    onClick={() => toggleFaq(index)}
-                    className="tw:w-full tw:px-6 tw:py-5 tw:text-left tw:flex tw:items-center tw:justify-between tw:gap-4 tw:hover:bg-white/[0.02] tw:transition-colors"
+          <div className="tw:grid tw:items-stretch tw:gap-4 tw:sm:gap-6 tw:lg:grid-cols-[1fr_1.25fr]">
+            <div className="tw:flex tw:flex-col tw:gap-4">
+              {FAQ_ITEMS.map((item, index) => {
+                const open = openFaq.includes(index);
+                return (
+                  <div
+                    key={item.q}
+                    className="svx-glass-panel tw:rounded-2xl tw:border tw:border-white/10 tw:overflow-hidden"
                   >
-                    <span className="svx-display tw:font-bold tw:text-sm tw:sm:text-base tw:text-white">
-                      {item.q}
-                    </span>
-                    <span
-                      className={`${
-                        open ? "tw:rotate-180" : ""
-                      } tw:w-8 tw:h-8 tw:rounded-lg tw:bg-white/5 tw:text-cyanGlow tw:flex tw:items-center tw:justify-center tw:shrink-0 tw:transition-transform tw:duration-200`}
+                    <button
+                      type="button"
+                      aria-expanded={open}
+                      aria-controls={`svx-faq-${index}`}
+                      onClick={() => toggleFaq(index)}
+                      className="tw:w-full tw:px-6 tw:py-5 tw:text-left tw:flex tw:items-center tw:justify-between tw:gap-4 tw:hover:bg-white/[0.02] tw:transition-colors"
                     >
-                      <Ico name="chevron-down" className="tw:text-xs" />
-                    </span>
-                  </button>
-                  {open ? (
-                    <div
-                      id={`svx-faq-${index}`}
-                      className="tw:px-6 tw:pb-5 tw:text-xs tw:sm:text-sm tw:text-slate-300 tw:leading-relaxed tw:border-t tw:border-white/5 tw:pt-3.5"
-                    >
-                      {item.a}
-                    </div>
-                  ) : null}
-                </div>
-              );
-            })}
+                      <span className="svx-display tw:font-bold tw:text-sm tw:sm:text-base tw:text-white">
+                        {item.q}
+                      </span>
+                      <span
+                        className={`${
+                          open ? "tw:rotate-180" : ""
+                        } tw:w-8 tw:h-8 tw:rounded-lg tw:bg-white/5 tw:text-cyanGlow tw:flex tw:items-center tw:justify-center tw:shrink-0 tw:transition-transform tw:duration-200`}
+                      >
+                        <Ico name="chevron-down" className="tw:text-xs" />
+                      </span>
+                    </button>
+                    {open ? (
+                      <div
+                        id={`svx-faq-${index}`}
+                        className="tw:px-6 tw:pb-5 tw:text-xs tw:sm:text-sm tw:text-slate-300 tw:leading-relaxed tw:border-t tw:border-white/5 tw:pt-3.5"
+                      >
+                        {item.a}
+                      </div>
+                    ) : null}
+                  </div>
+                );
+              })}
+            </div>
+
+            <div className="tw:order-first tw:flex tw:items-center tw:justify-center tw:lg:order-last tw:lg:-mt-24 tw:lg:self-start">
+              <Image
+                src="https://res.cloudinary.com/dwnnakrrh/image/upload/v1795681192/FAQ3_2_s4amwg.png"
+                alt="Frequently asked questions about RoyalTech Innovation"
+                width={800}
+                height={800}
+                sizes="(max-width: 1024px) 100vw, 45vw"
+                className="tw:block tw:h-auto tw:w-full tw:max-w-full"
+              />
+            </div>
           </div>
         </div>
       </section>
@@ -1313,20 +1329,32 @@ function ServiceCard({
       className={`${style.card} tw:scroll-mt-36 tw:group tw:cursor-pointer tw:rounded-2xl tw:p-6 tw:flex tw:flex-col tw:justify-between tw:text-left`}
     >
       <div>
-        <div className="tw:flex tw:items-center tw:justify-between tw:mb-4">
-          <div
-            className={`${style.iconBox} tw:w-12 tw:h-12 tw:rounded-xl tw:border tw:flex tw:items-center tw:justify-center tw:text-lg tw:transition-all tw:duration-300`}
-          >
-            <Ico name={service.icon} />
+        {service.pillar === "core" ? (
+          <div className="svx-card-media">
+            <Image
+              src={service.image ?? "/logo-mark.jpg"}
+              alt=""
+              fill
+              sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 25vw"
+              className="tw:object-cover"
+            />
           </div>
-          {style.badge ? (
-            <span
-              className={`${style.badge.className} tw:text-[10px] tw:font-bold tw:uppercase tw:tracking-wider tw:px-2.5 tw:py-0.5 tw:rounded-full tw:border`}
+        ) : (
+          <div className="tw:flex tw:items-center tw:justify-between tw:mb-4">
+            <div
+              className={`${style.iconBox} tw:w-12 tw:h-12 tw:rounded-xl tw:border tw:flex tw:items-center tw:justify-center tw:text-lg tw:transition-all tw:duration-300`}
             >
-              {style.badge.label}
-            </span>
-          ) : null}
-        </div>
+              <Ico name={service.icon} />
+            </div>
+            {style.badge ? (
+              <span
+                className={`${style.badge.className} tw:text-[10px] tw:font-bold tw:uppercase tw:tracking-wider tw:px-2.5 tw:py-0.5 tw:rounded-full tw:border`}
+              >
+                {style.badge.label}
+              </span>
+            ) : null}
+          </div>
+        )}
 
         <h3 className="svx-display tw:font-bold tw:text-lg tw:text-white tw:group-hover:text-cyanGlow tw:transition-colors tw:leading-snug">
           {service.title}
@@ -1361,9 +1389,7 @@ function ServiceCard({
         >
           Explore Details <Ico name="arrow-right" className="tw:text-[11px]" />
         </span>
-        <span className="tw:text-[11px] tw:px-2.5 tw:py-0.5 tw:rounded-full tw:bg-white/5 tw:text-slate-400 tw:font-medium">
-          {service.timeline}
-        </span>
+     
       </div>
     </article>
   );

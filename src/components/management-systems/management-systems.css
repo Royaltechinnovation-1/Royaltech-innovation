@@ -1,20 +1,20 @@
 ﻿/* Management Systems / Education Software landing page — RoyalTech Innovation */
 .ms-page {
-  --ms-navy: #061729;
-  --ms-navy-2: #0a2743;
-  --ms-navy-3: #0f3c5f;
-  --ms-cyan: #25c8e8;
-  --ms-cyan-bright: #6ee7f7;
-  --ms-blue: #3e7bff;
-  --ms-violet: #8b6cf5;
-  --ms-green: #4dd9a8;
-  --ms-amber: #ffc46b;
-  --ms-ink: #0a1e32;
-  --ms-body: #51677e;
-  --ms-line: #dce7ef;
-  --ms-soft: #f2f7fa;
-  --ms-bg: #f8fbfd;
-  --ms-shadow: 0 20px 55px rgba(7, 28, 50, 0.11);
+  --ms-navy: #020617;
+  --ms-navy-2: #061729;
+  --ms-navy-3: #0a2743;
+  --ms-cyan: #67e8f9;
+  --ms-cyan-bright: #a5f3fc;
+  --ms-blue: #38bdf8;
+  --ms-violet: #a78bfa;
+  --ms-green: #34d399;
+  --ms-amber: #fbbf24;
+  --ms-ink: #ffffff;
+  --ms-body: rgba(255, 255, 255, 0.78);
+  --ms-line: rgba(255, 255, 255, 0.16);
+  --ms-soft: rgba(255, 255, 255, 0.06);
+  --ms-bg: #020617;
+  --ms-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.7);
   position: relative;
   isolation: isolate;
   overflow: clip;
@@ -9954,5 +9954,375 @@
   .ms-cta-window-one { left: -4%; }
   .ms-cta-window-two { right: -6%; }
   .ms-cta-window-three { left: 4%; }
+}
+
+.ms-page {
+  color-scheme: dark;
+  font-family: var(--font-inter), Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--ms-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+.ms-page ::selection {
+  background: rgba(103, 232, 249, 0.35);
+}
+
+.ms-page .ms-breadcrumb,
+.ms-page .ms-hero,
+.ms-page .ms-section,
+.ms-page .ms-section.is-dark,
+.ms-page .ms-final-cta {
+  color: #fff;
+  background:#0f172a;
+}
+
+.ms-page .ms-hero-bg,
+.ms-page .ms-cta-bg,
+.ms-page .ms-section.is-dark::before {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+}
+
+.ms-page h1,
+.ms-page h2 {
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+}
+
+.ms-page h3,
+.ms-page h4 {
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.ms-page p,
+.ms-page li {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.ms-page strong,
+.ms-page b {
+  color: #fff;
+}
+
+.ms-page a {
+  color: inherit;
+}
+
+.ms-page .ms-eyebrow,
+.ms-page .ms-eyebrow.is-light {
+  color: var(--ms-cyan);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+}
+
+.ms-page .ms-eyebrow::before {
+  background: currentColor;
+}
+
+.ms-page .ms-hero-lead,
+.ms-page .ms-hero-meta,
+.ms-page .ms-hero-bottom,
+.ms-page .ms-section-heading p,
+.ms-page .ms-section-heading.is-light p,
+.ms-page .ms-intro-copy > p,
+.ms-page .ms-service-copy > p,
+.ms-page .ms-feature-copy > p,
+.ms-page .ms-environment-copy > p,
+.ms-page .ms-workflow-step p,
+.ms-page .ms-analytics-copy > p,
+.ms-page .ms-classroom-copy > p,
+.ms-page .ms-integrations-copy > p,
+.ms-page .ms-tech-note,
+.ms-page .ms-industry-row p,
+.ms-page .ms-why-item p,
+.ms-page .ms-process-step p,
+.ms-page .ms-security-list li,
+.ms-page .ms-benefit-grid .ms-check-item,
+.ms-page .ms-faq-help p,
+.ms-page .ms-faq-panel p,
+.ms-page .ms-related-link small,
+.ms-page .ms-final-cta-copy > p,
+.ms-page .ms-panel-label,
+.ms-page .ms-metric-label,
+.ms-page .ms-metric-note,
+.ms-page .ms-resource-top,
+.ms-page .ms-status-line,
+.ms-page .ms-flow-step,
+.ms-page .ms-float-row,
+.ms-page .ms-module-row,
+.ms-page .ms-student-row,
+.ms-page .ms-app-table-row,
+.ms-page .ms-eco-part,
+.ms-page .ms-integration-node small,
+.ms-page .ms-illustration-note,
+.ms-page .ms-note,
+.ms-page .ms-note-light {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.ms-page .ms-service-copy h3,
+.ms-page .ms-workflow-step h3,
+.ms-page .ms-process-step h3,
+.ms-page .ms-industry-row h3,
+.ms-page .ms-why-item h3,
+.ms-page .ms-faq-help h3,
+.ms-page .ms-related-link span,
+.ms-page .ms-mini-node strong,
+.ms-page .ms-eco-node span,
+.ms-page .ms-integration-node strong,
+.ms-page .ms-product-step strong,
+.ms-page .ms-region strong,
+.ms-page .ms-metric strong,
+.ms-page .ms-benefit-grid strong {
+  color: #fff;
+}
+
+.ms-page .ms-section-foot-cta,
+.ms-page .ms-intro-points,
+.ms-page .ms-tabs,
+.ms-page .ms-tab-list,
+.ms-page .ms-feature-metric,
+.ms-page .ms-environment-dashboard,
+.ms-page .ms-workflow-step,
+.ms-page .ms-process-step,
+.ms-page .ms-industry-row,
+.ms-page .ms-industries-aside,
+.ms-page .ms-faq-help,
+.ms-page .ms-related-link,
+.ms-page .ms-integration-highlight,
+.ms-page .ms-classroom-highlight,
+.ms-page .ms-tech-card,
+.ms-page .ms-why-item,
+.ms-page .ms-benefit-grid > li,
+.ms-page .ms-window,
+.ms-page .ms-window-bar,
+.ms-page .ms-service-block,
+.ms-page .ms-service-visual,
+.ms-page .ms-feature-panel,
+.ms-page .ms-environment-panel,
+.ms-page .ms-environment-visual,
+.ms-page .ms-feature-visual-wrap,
+.ms-page .ms-analytics-layout > div,
+.ms-page .ms-classroom-layout > div,
+.ms-page .ms-integrations-layout > div,
+.ms-page .ms-industries-visual,
+.ms-page .ms-industries-side,
+.ms-page .ms-why-visual,
+.ms-page .ms-security-visual,
+.ms-page .ms-security-highlight,
+.ms-page .ms-security-zones,
+.ms-page .ms-security-ops,
+.ms-page .ms-security-matrix,
+.ms-page .ms-benefits-visual,
+.ms-page .ms-before,
+.ms-page .ms-after,
+.ms-page .ms-before-console,
+.ms-page .ms-after-card,
+.ms-page .ms-organization-grid,
+.ms-page .ms-org-card,
+.ms-page .ms-org-chart,
+.ms-page .ms-profile-card,
+.ms-page .ms-live-card,
+.ms-page .ms-region,
+.ms-page .ms-product-step,
+.ms-page .ms-donut-card,
+.ms-page .ms-message-card,
+.ms-page .ms-status-row,
+.ms-page .ms-cta-window,
+.ms-page .ms-intro-visual-wrap,
+.ms-page .ms-why-visual-wrap,
+.ms-page .ms-hero-visual {
+  border-color: rgba(255, 255, 255, 0.16);
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.025)),
+    rgba(10, 18, 32, 0.48);
+  color: rgba(255, 255, 255, 0.88);
+  box-shadow:
+    0 30px 80px -30px rgba(0, 0, 0, 0.7),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.ms-page .ms-tab-list {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.ms-page .ms-tab,
+.ms-page .ms-tab:hover {
+  color: rgba(255, 255, 255, 0.72);
+  background: transparent;
+}
+
+.ms-page .ms-tab.is-active {
+  color: var(--ms-cyan);
+  background: rgba(103, 232, 249, 0.12);
+}
+
+.ms-page .ms-btn {
+  border-radius: 999px;
+  padding: 0 1.6rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.ms-page .ms-btn-solid,
+.ms-page .ms-btn-light,
+.ms-page .ms-btn-solid:hover,
+.ms-page .ms-btn-light:hover {
+  color: #0b1220;
+  background: var(--ms-cyan);
+  box-shadow: 0 10px 40px -8px rgba(103, 232, 249, 0.7);
+}
+
+.ms-page .ms-btn-solid:hover,
+.ms-page .ms-btn-light:hover {
+  box-shadow: 0 14px 50px -6px rgba(103, 232, 249, 0.9);
+}
+
+.ms-page .ms-btn-outline,
+.ms-page .ms-btn-quiet,
+.ms-page .ms-btn-outline:hover,
+.ms-page .ms-btn-quiet:hover {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.ms-page .ms-btn-outline:hover,
+.ms-page .ms-btn-quiet:hover {
+  border-color: var(--ms-cyan);
+}
+
+.ms-page .ms-text-cta,
+.ms-page .ms-text-cta:hover,
+.ms-page .ms-related-extra a,
+.ms-page .ms-related-extra a:hover,
+.ms-page .ms-final-contact a:hover {
+  color: var(--ms-cyan);
+}
+
+.ms-page .ms-btn:focus-visible,
+.ms-page .ms-tab:focus-visible,
+.ms-page .ms-faq-trigger:focus-visible {
+  outline-color: rgba(103, 232, 249, 0.6);
+}
+
+.ms-page .ms-tags li,
+.ms-page .ms-tags.is-light li {
+  border-color: rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.82);
+  font-weight: 500;
+}
+
+.ms-page .ms-hero-keywords span {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.ms-page .ms-hero-badge {
+  border-color: rgba(103, 232, 249, 0.24);
+  background: rgba(103, 232, 249, 0.12);
+  color: var(--ms-cyan);
+}
+
+.ms-page .ms-badge-pulse,
+.ms-page .ms-badge-pulse::after,
+.ms-page .ms-dot,
+.ms-page .ms-dot-green,
+.ms-page .ms-dot-blue,
+.ms-page .ms-dot-violet,
+.ms-page .ms-dot-amber,
+.ms-page .ms-dot-muted {
+  background: var(--ms-cyan);
+  box-shadow: 0 0 0 3px rgba(103, 232, 249, 0.12);
+}
+
+.ms-page .ms-check-item svg,
+.ms-page .ms-text-cta svg,
+.ms-page .ms-related-link svg,
+.ms-page .ms-service-number,
+.ms-page .ms-service-category,
+.ms-page .ms-step-number,
+.ms-page .ms-tab-index,
+.ms-page .ms-industry-icon,
+.ms-page .ms-workflow-icon,
+.ms-page .ms-process-node span,
+.ms-page .ms-faq-number,
+.ms-page .ms-faq-chevron,
+.ms-page .ms-faq-item.is-open .ms-faq-chevron,
+.ms-page .ms-security-list li svg,
+.ms-page .ms-security-copy .ms-security-highlight svg,
+.ms-page .ms-faq-help-icon,
+.ms-page .ms-feature-icon,
+.ms-page .ms-flow-arrow,
+.ms-page .ms-process-arrow,
+.ms-page .ms-eco-arrow,
+.ms-page .ms-benefit-arrow,
+.ms-page .ms-integration-highlight svg {
+  color: var(--ms-cyan);
+}
+
+.ms-page .ms-faq-list {
+  display: grid;
+  gap: 10px;
+}
+
+.ms-page .ms-faq-trigger,
+.ms-page .ms-faq-trigger:hover {
+  color: #fff;
+}
+
+.ms-page .ms-faq-trigger:hover,
+.ms-page .ms-faq-item.is-open .ms-faq-trigger {
+  color: var(--ms-cyan);
+}
+
+.ms-page .ms-bar,
+.ms-page .ms-mini-bar {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.ms-page .ms-bar-fill.is-cyan,
+.ms-page .ms-bar-fill.is-blue,
+.ms-page .ms-bar-fill.is-green,
+.ms-page .ms-bar-fill.is-violet {
+  background: var(--ms-cyan);
+}
+
+.ms-page .ms-window-dots i,
+.ms-page .ms-window-dots i:nth-child(2),
+.ms-page .ms-window-dots i:nth-child(3) {
+  background: rgba(103, 232, 249, 0.7);
+}
+
+.ms-page .ms-workflow-step:not(:last-child)::after {
+  border-color: rgba(103, 232, 249, 0.2);
+  background: rgba(103, 232, 249, 0.12);
+  color: var(--ms-cyan);
+}
+
+.ms-page .ms-hero-bg {
+  background-image:
+    linear-gradient(90deg, rgba(2, 6, 23, 0.94) 0%, rgba(2, 6, 23, 0.74) 45%, rgba(2, 6, 23, 0.32) 100%),
+    url("https://res.cloudinary.com/ugqc5gb8/image/upload/v1795788870/Predictive_Analytics_Model.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.ms-page .ms-hero-inner {
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+}
+
+.ms-page .ms-hero-copy {
+  width: min(100%, 960px);
+  max-width: 960px;
 }
 

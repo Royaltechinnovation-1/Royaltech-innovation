@@ -600,7 +600,7 @@ function WorkflowIcon({ kind }: { kind: string }) {
     orders: <Truck size={15} />,
     admin: <LayoutDashboard size={15} />,
   };
-  return <div className="ec-workflow-mini" aria-hidden="true"><span>{icons[kind] ?? <Store size={15} />}</span><i /><i /></div>;
+  return <div className="ec-workflow-mini" aria-hidden="true"><span>{icons[kind] ?? <Store size={15} />}</span></div>;
 }
 
 export function WorkflowMiniVisual({ kind }: { kind: string }) {
@@ -808,7 +808,7 @@ function ProcessIcon({ kind }: { kind: string }) {
     deployment: <Cloud size={15} />,
     support: <LifeBuoy size={15} />,
   };
-  return <div className="ec-process-mini" aria-hidden="true"><span>{icons[kind] ?? <Store size={15} />}</span><i /><i /><i /></div>;
+  return <div className="ec-process-mini" aria-hidden="true"><span>{icons[kind] ?? <Store size={15} />}</span></div>;
 }
 
 export function ProcessMiniVisual({ kind }: { kind: string }) {

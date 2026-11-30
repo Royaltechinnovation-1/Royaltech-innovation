@@ -15,7 +15,6 @@
   Database,
   FileText,
   GraduationCap,
-  Headphones,
   LayoutDashboard,
   Layers3,
   LockKeyhole,
@@ -25,7 +24,6 @@
   Plug,
   RefreshCw,
   Search,
-  Settings,
   ShieldCheck,
   Sparkles,
   UserRoundCog,
@@ -94,85 +92,6 @@ function ExamRow({ code, title, status, tone = "cyan" }: { code: string; title: 
       <span className="ms-mono">{code}</span>
       <span>{title}</span>
       <span className={`ms-badge is-${tone}`}>{status}</span>
-    </div>
-  );
-}
-
-export function HeroVisual() {
-  return (
-    <div
-      className="ms-hero-visual"
-      role="img"
-      aria-label="Illustrative education management dashboard showing students, courses, attendance, online classes, examinations and learning analytics with sample data"
-    >
-      <div className="ms-hero-aurora" />
-      <div className="ms-hero-gridlines" />
-      <Window title="learn.royaltech / education workspace" meta="sample data" className="ms-hero-window">
-        <div className="ms-edu-shell">
-          <aside className="ms-edu-sidebar">
-            <span className="ms-edu-logo"><GraduationCap size={15} /> EduSuite</span>
-            <NavRow icon={<LayoutDashboard size={13} />} label="Overview" active />
-            <NavRow icon={<UsersRound size={13} />} label="Students" />
-            <NavRow icon={<BookOpen size={13} />} label="Courses" />
-            <NavRow icon={<Video size={13} />} label="Live classes" />
-            <NavRow icon={<ClipboardCheck size={13} />} label="Examinations" />
-            <NavRow icon={<BarChart3 size={13} />} label="Analytics" />
-            <NavRow icon={<Settings size={13} />} label="Settings" />
-          </aside>
-
-          <div className="ms-edu-main">
-            <div className="ms-edu-top">
-              <span>Education overview</span>
-              <span className="ms-mono">current term · sample</span>
-            </div>
-            <div className="ms-edu-metrics">
-              <Metric label="Active students" value="1,248" tone="cyan" note="sample" />
-              <Metric label="Courses" value="36" tone="blue" note="sample" />
-              <Metric label="Attendance" value="92%" tone="green" note="sample" />
-              <Metric label="Exams scheduled" value="12" tone="violet" note="sample" />
-            </div>
-            <div className="ms-edu-split">
-              <div className="ms-edu-courses">
-                <PanelLabel>Learning activity</PanelLabel>
-                <div className="ms-course-grid">
-                  <div className="ms-course-card"><CourseThumb icon={<BookOpen size={19} />} tone="cyan" label="Science" /><strong>Biology — Cell Structure</strong><span className="ms-mono">Module 04 · 72%</span></div>
-                  <div className="ms-course-card"><CourseThumb icon={<Code2 size={19} />} tone="violet" label="Skills" /><strong>Frontend Fundamentals</strong><span className="ms-mono">Module 02 · 48%</span></div>
-                  <div className="ms-course-card"><CourseThumb icon={<BriefcaseBusiness size={19} />} tone="amber" label="Business" /><strong>Marketing Basics</strong><span className="ms-mono">Module 06 · 86%</span></div>
-                </div>
-                <div className="ms-chart-card">
-                  <div className="ms-chart-head"><span>Learning progress</span><span className="ms-mono">sample</span></div>
-                  <TinyChart line={learningLine} fillId="msHeroLearning" />
-                </div>
-              </div>
-              <div className="ms-edu-side-panel">
-                <PanelLabel>Live classes</PanelLabel>
-                <div className="ms-live-card"><span className="ms-live-icon"><Video size={15} /></span><span>Physics — Motion<small>10:30 · Room B</small></span><Dot tone="green" /></div>
-                <div className="ms-live-card"><span className="ms-live-icon is-blue"><Headphones size={15} /></span><span>Language Lab<small>12:00 · Online</small></span><Dot tone="cyan" /></div>
-                <PanelLabel>Recent students</PanelLabel>
-                <StudentRow name="A. Sharma" program="Class 11 · Science" status="active" />
-                <StudentRow name="R. Verma" program="BCA · Semester 3" status="active" tone="blue" />
-                <StudentRow name="M. Kaur" program="Commerce · Class 12" status="new" tone="amber" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </Window>
-      <div className="ms-float ms-float-exam">
-        <div className="ms-float-head"><ClipboardCheck size={13} /> <span>Examination</span><Dot tone="green" /></div>
-        <div className="ms-float-row"><span>Unit test · Mathematics</span><span className="ms-mono">scheduled</span></div>
-        <div className="ms-float-row"><span>Candidates</span><span className="ms-badge is-cyan">248</span></div>
-      </div>
-      <div className="ms-float ms-float-attendance">
-        <div className="ms-float-head"><CalendarDays size={13} /> <span>Attendance</span></div>
-        <div className="ms-float-row"><span>Today</span><b className="ms-mono">92%</b></div>
-        <div className="ms-attendance-dots"><i /><i /><i /><i /><i /><i /><i /><i /></div>
-      </div>
-      <div className="ms-float ms-float-course">
-        <BookOpen size={16} />
-        <span>course modules</span>
-        <b>organized</b>
-      </div>
-      <IllustrationNote />
     </div>
   );
 }

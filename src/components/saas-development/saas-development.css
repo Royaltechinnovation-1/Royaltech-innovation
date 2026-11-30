@@ -1,20 +1,22 @@
 /* SaaS Platform Development landing page — RoyalTech Innovation */
 .sd-page {
-  --sd-navy: #061729;
-  --sd-navy-2: #0a2743;
-  --sd-navy-3: #0f3c5f;
-  --sd-cyan: #25c8e8;
-  --sd-cyan-bright: #6ee7f7;
-  --sd-blue: #3e7bff;
-  --sd-violet: #8b6cf5;
-  --sd-green: #4dd9a8;
-  --sd-amber: #ffc46b;
-  --sd-ink: #0a1e32;
-  --sd-body: #51677e;
-  --sd-line: #dce7ef;
-  --sd-soft: #f2f7fa;
-  --sd-bg: #f8fbfd;
-  --sd-shadow: 0 20px 55px rgba(7, 28, 50, 0.11);
+  --sd-navy: #050b17;
+  --sd-navy-2: #0b1424;
+  --sd-navy-3: #0f172a;
+  --sd-cyan: #67e8f9;
+  --sd-cyan-bright: #a5f3fc;
+  --sd-accent-deep: #22d3ee;
+  --sd-blue: #38bdf8;
+  --sd-violet: #a78bfa;
+  --sd-green: #34d399;
+  --sd-amber: #fbbf24;
+  --sd-ink: #e6f7fb;
+  --sd-body: #cbd5e1;
+  --sd-muted: #94a3b8;
+  --sd-line: rgba(103, 232, 249, 0.16);
+  --sd-soft: #0a1424;
+  --sd-bg: #050b17;
+  --sd-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.6);
   position: relative;
   isolation: isolate;
   overflow: clip;
@@ -471,19 +473,21 @@
 .sd-hero-bg {
   position: absolute;
   inset: 0;
-  background:
-    radial-gradient(circle at 78% 34%, rgba(37, 200, 232, 0.2), transparent 31%),
-    radial-gradient(circle at 15% 78%, rgba(62, 123, 255, 0.16), transparent 32%);
+  background: url("https://res.cloudinary.com/ugqc5gb8/image/upload/v1796020175/Neon_SaaS_Architecture_Stack.png") center 35% / cover no-repeat;
   pointer-events: none;
+}
+
+.sd-hero-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(2, 6, 23, 0.94) 0%, rgba(2, 6, 23, 0.78) 42%, rgba(2, 6, 23, 0.4) 100%);
 }
 
 .sd-hero-inner {
   position: relative;
   z-index: 2;
-  display: grid;
-  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
-  align-items: center;
-  gap: clamp(32px, 4.4vw, 64px);
+  display: block;
 }
 
 .sd-hero-copy {
@@ -5107,4 +5111,413 @@
     justify-content: center;
     gap: 12px;
   }
+}
+
+.sd-page {
+  color-scheme: dark;
+  font-family: var(--font-inter), Inter, ui-sans-serif, system-ui, sans-serif;
+  background: var(--sd-bg);
+  color: var(--sd-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+.sd-page ::selection {
+  background: rgba(103, 232, 249, 0.35);
+}
+
+.sd-page .sd-breadcrumb,
+.sd-page .sd-hero,
+.sd-page .sd-section,
+.sd-page .sd-section.is-dark,
+.sd-page .sd-final-cta {
+  color: var(--sd-ink);
+  background:
+    radial-gradient(ellipse at 20% 0%, rgba(103, 232, 249, 0.14), transparent 60%),
+    radial-gradient(ellipse at 90% 100%, rgba(56, 189, 248, 0.1), transparent 55%),
+    var(--sd-navy);
+}
+
+.sd-page .sd-section.is-dark {
+  background:
+    radial-gradient(ellipse at 12% 10%, rgba(103, 232, 249, 0.12), transparent 58%),
+    radial-gradient(ellipse at 88% 90%, rgba(34, 211, 238, 0.08), transparent 55%),
+    linear-gradient(145deg, #050b17, #0b1424);
+}
+
+.sd-page .sd-hero-gridlines,
+.sd-page .sd-cta-bg,
+.sd-page .sd-section.is-dark::before {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+}
+
+.sd-page .sd-hero-aurora {
+  background:
+    radial-gradient(circle at 78% 34%, rgba(103, 232, 249, 0.16), transparent 32%),
+    radial-gradient(circle at 15% 78%, rgba(56, 189, 248, 0.12), transparent 34%);
+}
+
+.sd-page h1,
+.sd-page h2 {
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+}
+
+.sd-page h3,
+.sd-page h4 {
+  color: var(--sd-ink);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.sd-page p,
+.sd-page li {
+  color: var(--sd-body);
+}
+
+.sd-page strong,
+.sd-page b {
+  color: #fff;
+}
+
+.sd-page a {
+  color: inherit;
+}
+
+.sd-page .sd-eyebrow,
+.sd-page .sd-eyebrow.is-light {
+  color: var(--sd-cyan-bright);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+}
+
+.sd-page .sd-eyebrow::before {
+  background: currentColor;
+}
+
+.sd-page .sd-hero-lead,
+.sd-page .sd-hero-meta,
+.sd-page .sd-hero-bottom,
+.sd-page .sd-section-heading p,
+.sd-page .sd-section-heading.is-light p,
+.sd-page .sd-intro-copy > p,
+.sd-page .sd-service-copy > p,
+.sd-page .sd-feature-copy > p,
+.sd-page .sd-model-copy > p,
+.sd-page .sd-workflow-step p,
+.sd-page .sd-analytics-copy > p,
+.sd-page .sd-ux-copy > p,
+.sd-page .sd-integrations-copy > p,
+.sd-page .sd-tech-note,
+.sd-page .sd-industry-row p,
+.sd-page .sd-why-item p,
+.sd-page .sd-process-step p,
+.sd-page .sd-security-list li,
+.sd-page .sd-benefit-grid .sd-check-item,
+.sd-page .sd-faq-help p,
+.sd-page .sd-faq-panel p,
+.sd-page .sd-related-link small,
+.sd-page .sd-final-cta-copy > p,
+.sd-page .sd-panel-label,
+.sd-page .sd-metric-label,
+.sd-page .sd-metric-note,
+.sd-page .sd-resource-top,
+.sd-page .sd-status-line,
+.sd-page .sd-flow-step,
+.sd-page .sd-float-row,
+.sd-page .sd-subscription-row,
+.sd-page .sd-order-row,
+.sd-page .sd-app-table-row,
+.sd-page .sd-ecosystem-node small,
+.sd-page .sd-integration-node small,
+.sd-page .sd-map-tag,
+.sd-page .sd-why-tag,
+.sd-page .sd-zone-note,
+.sd-page .sd-illustration-note,
+.sd-page .sd-note,
+.sd-page .sd-note-light {
+  color: var(--sd-muted);
+}
+
+.sd-page .sd-service-copy h3,
+.sd-page .sd-workflow-step h3,
+.sd-page .sd-process-step h3,
+.sd-page .sd-industry-row h3,
+.sd-page .sd-why-item h3,
+.sd-page .sd-faq-help h3,
+.sd-page .sd-related-link span,
+.sd-page .sd-mini-node strong,
+.sd-page .sd-ecosystem-node strong,
+.sd-page .sd-integration-node strong,
+.sd-page .sd-product-step strong,
+.sd-page .sd-plan strong,
+.sd-page .sd-metric strong,
+.sd-page .sd-benefit-grid strong {
+  color: var(--sd-ink);
+}
+
+.sd-page .sd-section-foot-cta,
+.sd-page .sd-intro-points,
+.sd-page .sd-tabs,
+.sd-page .sd-tab-list,
+.sd-page .sd-feature-metric,
+.sd-page .sd-model-dashboard,
+.sd-page .sd-workflow-step,
+.sd-page .sd-process-step,
+.sd-page .sd-industry-row,
+.sd-page .sd-industries-aside,
+.sd-page .sd-faq-help,
+.sd-page .sd-related-link,
+.sd-page .sd-integration-highlight,
+.sd-page .sd-ux-highlight,
+.sd-page .sd-tech-card,
+.sd-page .sd-why-item,
+.sd-page .sd-benefit-grid > li,
+.sd-page .sd-window,
+.sd-page .sd-window-bar,
+.sd-page .sd-service-block,
+.sd-page .sd-service-visual,
+.sd-page .sd-feature-panel,
+.sd-page .sd-feature-visual-wrap,
+.sd-page .sd-feature-visual,
+.sd-page .sd-feature-flow,
+.sd-page .sd-feature-node,
+.sd-page .sd-model-panel,
+.sd-page .sd-model-visual,
+.sd-page .sd-analytics-layout > div,
+.sd-page .sd-ux-layout > div,
+.sd-page .sd-integrations-layout > div,
+.sd-page .sd-industries-visual,
+.sd-page .sd-industries-side,
+.sd-page .sd-why-visual,
+.sd-page .sd-security-visual,
+.sd-page .sd-security-highlight,
+.sd-page .sd-security-zones,
+.sd-page .sd-security-ops,
+.sd-page .sd-security-matrix,
+.sd-page .sd-benefits-visual,
+.sd-page .sd-before,
+.sd-page .sd-after,
+.sd-page .sd-after-grid,
+.sd-page .sd-before-console,
+.sd-page .sd-cta-window,
+.sd-page .sd-intro-visual-wrap,
+.sd-page .sd-why-visual-wrap,
+.sd-page .sd-hero-visual,
+.sd-page .sd-hero-window,
+.sd-page .sd-app-shell,
+.sd-page .sd-app-sidebar,
+.sd-page .sd-app-services,
+.sd-page .sd-app-main,
+.sd-page .sd-app-chart,
+.sd-page .sd-custom-shell,
+.sd-page .sd-custom-window,
+.sd-page .sd-product-window,
+.sd-page .sd-subscription-window,
+.sd-page .sd-tenant-dashboard,
+.sd-page .sd-tenant-column,
+.sd-page .sd-integration-dashboard,
+.sd-page .sd-integration-hub,
+.sd-page .sd-integration-ring,
+.sd-page .sd-architecture-node,
+.sd-page .sd-architecture-panels,
+.sd-page .sd-intro-window,
+.sd-page .sd-intro-metrics,
+.sd-page .sd-intro-environments,
+.sd-page .sd-why-window-main,
+.sd-page .sd-why-window-small,
+.sd-page .sd-why-stack,
+.sd-page .sd-why-status,
+.sd-page .sd-why-deploy,
+.sd-page .sd-ux-journey,
+.sd-page .sd-ux-step,
+.sd-page .sd-process-mini,
+.sd-page .sd-workflow-mini,
+.sd-page .sd-plan-grid,
+.sd-page .sd-model-grid,
+.sd-page .sd-metric-grid,
+.sd-page .sd-role-grid,
+.sd-page .sd-prototype-card,
+.sd-page .sd-revenue-card,
+.sd-page .sd-chart-card,
+.sd-page .sd-metric,
+.sd-page .sd-mini-node,
+.sd-page .sd-float,
+.sd-page .sd-float-row,
+.sd-page .sd-zone {
+  border-color: rgba(255, 255, 255, 0.12);
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.03)),
+    rgba(11, 20, 36, 0.62);
+  color: var(--sd-ink);
+  box-shadow:
+    0 30px 80px -30px rgba(0, 0, 0, 0.7),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.sd-page .sd-tab-list {
+  border: 1px solid var(--sd-line);
+  background: rgba(5, 11, 23, 0.5);
+}
+
+.sd-page .sd-tab,
+.sd-page .sd-tab:hover {
+  color: var(--sd-muted);
+  background: transparent;
+}
+
+.sd-page .sd-tab.is-active {
+  color: var(--sd-cyan);
+  background: rgba(103, 232, 249, 0.1);
+}
+
+.sd-page .sd-btn {
+  border-radius: 999px;
+  padding: 0 1.6rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.sd-page .sd-btn-solid,
+.sd-page .sd-btn-light,
+.sd-page .sd-btn-solid:hover,
+.sd-page .sd-btn-light:hover {
+  color: #0b1220;
+  background: var(--sd-cyan);
+  box-shadow: 0 10px 40px -8px rgba(103, 232, 249, 0.7);
+}
+
+.sd-page .sd-btn-solid:hover,
+.sd-page .sd-btn-light:hover {
+  box-shadow: 0 14px 50px -6px rgba(103, 232, 249, 0.9);
+}
+
+.sd-page .sd-btn-outline,
+.sd-page .sd-btn-quiet,
+.sd-page .sd-btn-outline:hover,
+.sd-page .sd-btn-quiet:hover {
+  color: var(--sd-ink);
+  border-color: rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.sd-page .sd-btn-outline:hover,
+.sd-page .sd-btn-quiet:hover {
+  border-color: var(--sd-cyan);
+  color: var(--sd-cyan-bright);
+}
+
+.sd-page .sd-text-cta,
+.sd-page .sd-text-cta:hover,
+.sd-page .sd-related-extra a,
+.sd-page .sd-related-extra a:hover,
+.sd-page .sd-final-contact a:hover {
+  color: var(--sd-cyan-bright);
+}
+
+.sd-page .sd-btn:focus-visible,
+.sd-page .sd-tab:focus-visible,
+.sd-page .sd-faq-trigger:focus-visible {
+  outline-color: var(--sd-accent-deep, #22d3ee);
+}
+
+.sd-page .sd-tags li,
+.sd-page .sd-tags.is-light li {
+  border-color: rgba(103, 232, 249, 0.24);
+  background: rgba(103, 232, 249, 0.1);
+  color: var(--sd-cyan-bright);
+  font-weight: 500;
+}
+
+.sd-page .sd-hero-keywords span {
+  border-color: var(--sd-line);
+  background: rgba(103, 232, 249, 0.08);
+  color: var(--sd-cyan-bright);
+}
+
+.sd-page .sd-hero-badge,
+.sd-page .sd-badge,
+.sd-page .sd-badge.is-cyan,
+.sd-page .sd-tag.is-cyan {
+  border-color: rgba(103, 232, 249, 0.35);
+  background: rgba(103, 232, 249, 0.12);
+  color: var(--sd-cyan-bright);
+}
+
+.sd-page .sd-badge-pulse,
+.sd-page .sd-dot,
+.sd-page .sd-dot-green,
+.sd-page .sd-dot-blue,
+.sd-page .sd-dot-violet,
+.sd-page .sd-dot-amber,
+.sd-page .sd-dot-muted {
+  background: var(--sd-cyan);
+  box-shadow: 0 0 0 3px rgba(103, 232, 249, 0.12);
+}
+
+.sd-page .sd-check-item svg,
+.sd-page .sd-text-cta svg,
+.sd-page .sd-related-link svg,
+.sd-page .sd-service-number,
+.sd-page .sd-service-category,
+.sd-page .sd-step-number,
+.sd-page .sd-tab-index,
+.sd-page .sd-industry-icon,
+.sd-page .sd-workflow-icon,
+.sd-page .sd-process-node span,
+.sd-page .sd-faq-number,
+.sd-page .sd-faq-chevron,
+.sd-page .sd-faq-item.is-open .sd-faq-chevron,
+.sd-page .sd-security-list li svg,
+.sd-page .sd-security-copy .sd-security-highlight svg,
+.sd-page .sd-faq-help-icon,
+.sd-page .sd-feature-icon,
+.sd-page .sd-flow-arrow,
+.sd-page .sd-feature-arrow,
+.sd-page .sd-ux-arrow,
+.sd-page .sd-benefit-arrow,
+.sd-page .sd-architecture-arrow,
+.sd-page .sd-integration-highlight svg {
+  color: var(--sd-cyan);
+}
+
+.sd-page .sd-faq-trigger,
+.sd-page .sd-faq-trigger:hover {
+  color: var(--sd-ink);
+}
+
+.sd-page .sd-faq-trigger:hover,
+.sd-page .sd-faq-item.is-open .sd-faq-trigger {
+  color: var(--sd-cyan-bright);
+}
+
+.sd-page .sd-bar,
+.sd-page .sd-mini-bar {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.sd-page .sd-bar-fill.is-cyan,
+.sd-page .sd-bar-fill.is-blue,
+.sd-page .sd-bar-fill.is-green,
+.sd-page .sd-bar-fill.is-violet {
+  background: var(--sd-cyan);
+}
+
+.sd-page .sd-window-dots i,
+.sd-page .sd-window-dots i:nth-child(2),
+.sd-page .sd-window-dots i:nth-child(3) {
+  background: rgba(103, 232, 249, 0.7);
+}
+
+.sd-page .sd-cta-orbit span,
+.sd-page .sd-cta-orbit span:nth-child(2),
+.sd-page .sd-cta-orbit span:nth-child(3),
+.sd-page .sd-cta-orbit span:nth-child(4) {
+  border-color: rgba(103, 232, 249, 0.2);
 }

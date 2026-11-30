@@ -1,3 +1,4 @@
+import { Inter } from "next/font/google";
 import {
   Activity,
   ArrowRight,
@@ -59,7 +60,6 @@ import {
   CapabilityVisual,
   CtaVisual,
   DevOpsVisual,
-  HeroVisual,
   IndustriesVisual,
   InfrastructureVisual,
   IntroVisual,
@@ -75,6 +75,8 @@ import {
   WhyVisual,
   WorkflowMiniVisual,
 } from "./visuals";
+
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 
 const industryIcons: Record<string, ReactNode> = {
   healthcare: <HeartPulse size={17} />,
@@ -102,7 +104,7 @@ const serviceVisuals: Record<string, ReactNode> = {
 function Breadcrumbs() {
   return (
     <nav className="cd-breadcrumb" aria-label="Breadcrumb">
-      <div className="cd-container">
+      {/* <div className="cd-container">
         <ol>
           <li><Link href="/">Home</Link></li>
           <li aria-hidden="true">/</li>
@@ -110,7 +112,7 @@ function Breadcrumbs() {
           <li aria-hidden="true">/</li>
           <li aria-current="page">Cloud &amp; DevOps</li>
         </ol>
-      </div>
+      </div> */}
     </nav>
   );
 }
@@ -144,12 +146,11 @@ function Hero() {
             <span><Check size={14} /> Configuration aligned to requirements</span>
           </div>
         </div>
-        <HeroVisual />
       </div>
-      <div className="cd-container cd-hero-bottom">
+      {/* <div className="cd-container cd-hero-bottom">
         <span className="cd-scroll-cue"><i /> Scroll to explore</span>
         <span>Cloud Computing Company in Mohali · Cloud Services Company in Chandigarh · Cloud Infrastructure Company in Punjab</span>
-      </div>
+      </div> */}
     </section>
   );
 }
@@ -572,8 +573,8 @@ function Benefits() {
         />
         <div data-reveal><BenefitsVisual /></div>
         <ul className="cd-benefit-grid" data-reveal>
-          {benefits.map((benefit) => (
-            <li key={benefit.title}><CheckItem><strong>{benefit.title}</strong> — {benefit.text}</CheckItem></li>
+          {benefits.map((benefit,idx) => (
+            <CheckItem key={idx}><strong>{benefit.title}</strong> — {benefit.text}</CheckItem>
           ))}
         </ul>
       </div>
@@ -660,7 +661,7 @@ function FinalCta() {
 
 export default function CloudDevopsPage() {
   return (
-    <div className="cd-page">
+    <div className={`cd-page ${inter.variable}`}>
       <ScrollReveal />
       <Breadcrumbs />
       <Hero />

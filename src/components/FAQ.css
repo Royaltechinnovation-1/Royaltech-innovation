@@ -1,0 +1,61 @@
+/* FAQ layout */
+.faq {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* left: questions, right: image */
+  gap: 2rem;
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: 0 1rem;
+  /* Row height will be driven by the taller column (questions) */
+}
+
+/* Left column – questions (fit‑content height) */
+.faq-copy {
+  position: sticky;
+  top: 120px; /* align with header */
+  /* No explicit height – let content determine it */
+}
+
+/* Right column – image container, match height of left column */
+.faq-media {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  height: 100%;            /* take the full grid row height (same as .faq-copy) */
+  overflow: hidden;
+}
+
+.faq-image {
+  max-width: 100%;
+  max-height: 100%;        /* never exceed the column height */
+  height: auto;
+  object-fit: contain;
+}
+
+/* Sticky image on very large screens (optional) */
+@media (min-width: 1440px) {
+  .faq-media {
+    position: sticky;
+    top: 120px;
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 960px) {
+  .faq {
+    grid-template-columns: 1fr;
+  }
+  .faq-copy {
+    position: static;
+    top: auto;
+  }
+  .faq-media {
+    margin-top: 1.5rem;
+    height: auto;
+    overflow: visible;
+  }
+}
+
+
+

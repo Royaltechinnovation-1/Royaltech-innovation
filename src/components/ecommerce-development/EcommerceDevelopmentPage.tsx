@@ -1,3 +1,4 @@
+import { Inter } from "next/font/google";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -49,7 +50,6 @@ import {
   CtaVisual,
   FeatureFlowVisual,
   FeatureVisual,
-  HeroVisual,
   IndustriesVisual,
   IntegrationEcosystemVisual,
   IntroVisual,
@@ -67,6 +67,8 @@ import {
 } from "./visuals";
 import "./ecommerce-development.css";
 
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
+
 const serviceVisuals = {
   "online-store-development": <OnlineStoreVisual />,
   "multi-vendor-marketplace": <MarketplaceVisual />,
@@ -78,7 +80,7 @@ const serviceVisuals = {
 function Breadcrumbs() {
   return (
     <nav className="ec-breadcrumb" aria-label="Breadcrumb">
-      <div className="ec-container">
+      {/* <div className="ec-container">
         <ol>
           <li><Link href="/">Home</Link></li>
           <li aria-hidden="true">/</li>
@@ -86,7 +88,7 @@ function Breadcrumbs() {
           <li aria-hidden="true">/</li>
           <li aria-current="page">E-commerce Development</li>
         </ol>
-      </div>
+      </div> */}
     </nav>
   );
 }
@@ -121,12 +123,11 @@ function Hero() {
             <span><Check size={14} /> Checkout and integrations defined with your team</span>
           </div>
         </div>
-        <HeroVisual />
       </div>
-      <div className="ec-container ec-hero-bottom">
+      {/* <div className="ec-container ec-hero-bottom">
         <span className="ec-scroll-cue"><i /> Scroll to explore</span>
         <span>Ecommerce Development Company · Online Stores · Marketplaces · Payment Integrations</span>
-      </div>
+      </div> */}
     </section>
   );
 }
@@ -334,7 +335,7 @@ function DashboardsAnalytics() {
             />
             <TagList items={analyticsItems} light />
             <PrimaryCta service="Ecommerce Dashboard Development" source="ecommerce-analytics">Build a store dashboard</PrimaryCta>
-            <p className="ec-note-light">All figures shown in the dashboard mockup are illustrative sample data.</p>
+            {/* <p className="ec-note-light">All figures shown in the dashboard mockup are illustrative sample data.</p> */}
           </div>
           <div data-reveal><AnalyticsVisual /></div>
         </div>
@@ -425,7 +426,7 @@ function Technologies() {
             </div>
           ))}
         </div>
-        <p className="ec-note-light">Platform options and technology choices are confirmed during discovery. We do not assume an official certification or partnership that has not been agreed for your project.</p>
+        {/* <p className="ec-note-light">Platform options and technology choices are confirmed during discovery. We do not assume an official certification or partnership that has not been agreed for your project.</p> */}
       </div>
     </section>
   );
@@ -567,8 +568,8 @@ function Benefits() {
         />
         <div data-reveal><BenefitsVisual /></div>
         <ul className="ec-benefit-grid" data-reveal>
-          {benefits.map((benefit) => (
-            <li key={benefit.title}><CheckItem><strong>{benefit.title}</strong> — {benefit.text}</CheckItem></li>
+          {benefits.map((benefit,idx) => (
+            <CheckItem key={idx}><strong>{benefit.title}</strong> — {benefit.text}</CheckItem>
           ))}
         </ul>
       </div>
@@ -606,8 +607,8 @@ function RelatedServices() {
       <div className="ec-container">
         <SectionHeading id="ec-related-title" eyebrow="Related Services" title="Custom E-commerce Development Solutions for Modern Businesses" description="Ecommerce platforms work best when connected to the wider web, software, mobile, design, marketing and operations ecosystem around them." />
         <div className="ec-related-grid">
-          {relatedLinks.map((link) => (
-            <Link href={link.href} className="ec-related-link" key={link.label}>
+          {relatedLinks.map((link,idx) => (
+            <Link href={link.href} className="ec-related-link" key={idx}>
               <span>{link.label}</span>
               <small>{link.note}</small>
               <ArrowRight size={15} aria-hidden="true" />
@@ -656,7 +657,7 @@ function FinalCta() {
 
 export default function EcommerceDevelopmentPage() {
   return (
-    <div className="ec-page">
+    <div className={`ec-page ${inter.variable}`}>
       <ScrollReveal />
       <Breadcrumbs />
       <Hero />

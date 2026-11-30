@@ -40,24 +40,60 @@
       rgba(11, 18, 32, 0.08) 100%);
 }
 
-/* ---------- Copy column ---------- */
+/* ---------- Copy column: screen-adaptive width matching home page (.page-wrap) ---------- */
 .about-theme .ae-hero-inner {
-  max-width: 1400px;
+  width: 100%;
+  max-width: 2200px;
+  margin-inline: auto;
+  padding-inline: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .about-theme .ae-hero-inner {
+    padding-inline: 1rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .about-theme .ae-hero-inner {
+    padding-inline: 1.5rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .about-theme .ae-hero-inner {
+    padding-inline: 2.5rem;
+  }
+}
+
+@media (min-width: 1920px) {
+  .about-theme .ae-hero-inner {
+    padding-inline: 3.5rem;
+  }
 }
 
 /* Large screens: widen the copy column so the layout does not look small on 1920px+ displays. */
-@media (min-width: 1800px) {
-  .about-theme .ae-hero-inner {
-    max-width: 1600px;
+@media (min-width: 1440px) {
+  .about-theme .ae .ae-hero h1 {
+    font-size: clamp(3.2rem, 4.4vw, 5rem);
+    max-width: 15ch;
   }
 
+  .about-theme .ae .ae-hero-lead {
+    font-size: 1.2rem;
+    max-width: 40rem;
+  }
+}
+
+@media (min-width: 1800px) {
   .about-theme .ae .ae-hero h1 {
-    font-size: clamp(5rem, 4.6vw, 6.25rem);
+    font-size: clamp(4.5rem, 4.2vw, 5.8rem);
+    max-width: 16ch;
   }
 
   .about-theme .ae .ae-hero-lead {
     font-size: 1.3rem;
-    max-width: 40rem;
+    max-width: 44rem;
   }
 }
 

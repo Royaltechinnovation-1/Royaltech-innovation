@@ -1,20 +1,22 @@
 /* Cloud & DevOps landing page — RoyalTech Innovation */
 .cd-page {
-  --cd-navy: #061729;
-  --cd-navy-2: #0a2743;
-  --cd-navy-3: #0f3c5f;
-  --cd-cyan: #25c8e8;
-  --cd-cyan-bright: #6ee7f7;
-  --cd-blue: #3e7bff;
-  --cd-violet: #8b6cf5;
-  --cd-green: #4dd9a8;
-  --cd-amber: #ffc46b;
-  --cd-ink: #0a1e32;
-  --cd-body: #51677e;
-  --cd-line: #dce7ef;
-  --cd-soft: #f2f7fa;
-  --cd-bg: #f8fbfd;
-  --cd-shadow: 0 20px 55px rgba(7, 28, 50, 0.11);
+  --cd-navy: #050b17;
+  --cd-navy-2: #0b1424;
+  --cd-navy-3: #0f172a;
+  --cd-cyan: #67e8f9;
+  --cd-cyan-bright: #a5f3fc;
+  --cd-accent-deep: #22d3ee;
+  --cd-blue: #38bdf8;
+  --cd-violet: #a78bfa;
+  --cd-green: #34d399;
+  --cd-amber: #fbbf24;
+  --cd-ink: #e6f7fb;
+  --cd-body: #cbd5e1;
+  --cd-muted: #94a3b8;
+  --cd-line: rgba(103, 232, 249, 0.16);
+  --cd-soft: #0a1424;
+  --cd-bg: #050b17;
+  --cd-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.6);
   position: relative;
   isolation: isolate;
   overflow: clip;
@@ -4155,4 +4157,446 @@
     opacity: 1;
     transform: none;
   }
+}
+
+.cd-page {
+  color-scheme: dark;
+  font-family: var(--font-inter), Inter, ui-sans-serif, system-ui, sans-serif;
+  background: var(--cd-bg);
+  color: var(--cd-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+.cd-page ::selection {
+  background: rgba(103, 232, 249, 0.35);
+}
+
+.cd-page .cd-breadcrumb,
+.cd-page .cd-hero,
+.cd-page .cd-section,
+.cd-page .cd-section.is-dark,
+.cd-page .cd-final-cta {
+  color: var(--cd-ink);
+  background:
+    radial-gradient(ellipse at 20% 0%, rgba(103, 232, 249, 0.14), transparent 60%),
+    radial-gradient(ellipse at 90% 100%, rgba(56, 189, 248, 0.1), transparent 55%),
+    var(--cd-navy);
+}
+
+.cd-page .cd-section.is-dark {
+  background:
+    radial-gradient(ellipse at 12% 10%, rgba(103, 232, 249, 0.12), transparent 58%),
+    radial-gradient(ellipse at 88% 90%, rgba(34, 211, 238, 0.08), transparent 55%),
+    linear-gradient(145deg, #050b17, #0b1424);
+}
+
+.cd-page .cd-hero-bg,
+.cd-page .cd-hero-gridlines,
+.cd-page .cd-cta-bg,
+.cd-page .cd-section.is-dark::before {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+}
+
+.cd-page .cd-hero-aurora {
+  background:
+    radial-gradient(circle at 78% 34%, rgba(103, 232, 249, 0.16), transparent 32%),
+    radial-gradient(circle at 15% 78%, rgba(56, 189, 248, 0.12), transparent 34%);
+}
+
+.cd-page h1,
+.cd-page h2 {
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+}
+
+.cd-page h3,
+.cd-page h4 {
+  color: var(--cd-ink);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.cd-page p,
+.cd-page li {
+  color: var(--cd-body);
+}
+
+.cd-page strong,
+.cd-page b {
+  color: #fff;
+}
+
+.cd-page a {
+  color: inherit;
+}
+
+.cd-page .cd-eyebrow,
+.cd-page .cd-eyebrow.is-light {
+  color: var(--cd-cyan-bright);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  line-height: 1.3;
+}
+
+.cd-page .cd-eyebrow::before {
+  background: currentColor;
+}
+
+.cd-page .cd-section-heading h2 {
+  letter-spacing: -0.03em;
+}
+
+.cd-page .cd-section-heading p,
+.cd-page .cd-section-heading.is-light p {
+  line-height: 1.75;
+}
+
+.cd-page .cd-hero-lead,
+.cd-page .cd-hero-meta,
+.cd-page .cd-hero-bottom,
+.cd-page .cd-section-heading p,
+.cd-page .cd-section-heading.is-light p,
+.cd-page .cd-intro-copy > p,
+.cd-page .cd-service-copy > p,
+.cd-page .cd-capability-copy > p,
+.cd-page .cd-solution-copy > p,
+.cd-page .cd-modernization-copy > p,
+.cd-page .cd-monitoring-copy > p,
+.cd-page .cd-devops-copy > p,
+.cd-page .cd-workflow-step p,
+.cd-page .cd-process-step p,
+.cd-page .cd-industry-row p,
+.cd-page .cd-why-item p,
+.cd-page .cd-security-list li,
+.cd-page .cd-benefit-grid .cd-check-item,
+.cd-page .cd-faq-help p,
+.cd-page .cd-faq-panel p,
+.cd-page .cd-related-link small,
+.cd-page .cd-final-cta-copy > p,
+.cd-page .cd-panel-label,
+.cd-page .cd-metric-label,
+.cd-page .cd-metric-note,
+.cd-page .cd-resource-top,
+.cd-page .cd-status-line,
+.cd-page .cd-flow-step,
+.cd-page .cd-float-row,
+.cd-page .cd-app-table-row,
+.cd-page .cd-server-row,
+.cd-page .cd-region-list,
+.cd-page .cd-migration-note,
+.cd-page .cd-illustration-note,
+.cd-page .cd-note,
+.cd-page .cd-note-light,
+.cd-page .cd-zone-note {
+  color: var(--cd-muted);
+}
+
+.cd-page .cd-service-copy h3,
+.cd-page .cd-capability-copy h3,
+.cd-page .cd-solution-copy h3,
+.cd-page .cd-workflow-step h3,
+.cd-page .cd-process-step h3,
+.cd-page .cd-industry-row h3,
+.cd-page .cd-why-item h3,
+.cd-page .cd-faq-help h3,
+.cd-page .cd-related-link span,
+.cd-page .cd-mini-node strong,
+.cd-page .cd-metric strong,
+.cd-page .cd-benefit-grid strong {
+  color: var(--cd-ink);
+}
+
+.cd-page .cd-section-foot-cta,
+.cd-page .cd-intro-points,
+.cd-page .cd-tabs,
+.cd-page .cd-tab-list,
+.cd-page .cd-env-tabs,
+.cd-page .cd-service-block,
+.cd-page .cd-service-visual,
+.cd-page .cd-capability-panel,
+.cd-page .cd-capability-visual,
+.cd-page .cd-capability-detail,
+.cd-page .cd-capability-metric,
+.cd-page .cd-cap-visual,
+.cd-page .cd-cap-chart,
+.cd-page .cd-cap-map,
+.cd-page .cd-cap-meter,
+.cd-page .cd-cap-rows,
+.cd-page .cd-solution-panel,
+.cd-page .cd-solution-visual,
+.cd-page .cd-solution-dashboard,
+.cd-page .cd-solution-grid,
+.cd-page .cd-migration-panel,
+.cd-page .cd-migration-dashboard,
+.cd-page .cd-migration-journey,
+.cd-page .cd-devops-pipeline,
+.cd-page .cd-devops-dashboard,
+.cd-page .cd-pipeline-window,
+.cd-page .cd-pipeline-dashboard,
+.cd-page .cd-monitoring-window,
+.cd-page .cd-monitoring-dashboard,
+.cd-page .cd-modernization-highlight,
+.cd-page .cd-modernization-visual,
+.cd-page .cd-infra-window,
+.cd-page .cd-infra-dashboard,
+.cd-page .cd-infra-grid,
+.cd-page .cd-infra-side,
+.cd-page .cd-journey-window,
+.cd-page .cd-journey-dashboard,
+.cd-page .cd-journey-grid,
+.cd-page .cd-workflow-step,
+.cd-page .cd-process-step,
+.cd-page .cd-industry-row,
+.cd-page .cd-industries-aside,
+.cd-page .cd-industries-window,
+.cd-page .cd-industries-visual,
+.cd-page .cd-security-window,
+.cd-page .cd-security-dashboard,
+.cd-page .cd-security-zones,
+.cd-page .cd-security-ops,
+.cd-page .cd-security-matrix,
+.cd-page .cd-why-window-main,
+.cd-page .cd-why-window-small,
+.cd-page .cd-why-stack,
+.cd-page .cd-why-status,
+.cd-page .cd-why-deploy,
+.cd-page .cd-why-map,
+.cd-page .cd-why-float,
+.cd-page .cd-why-item,
+.cd-page .cd-benefit-grid > li,
+.cd-page .cd-benefits-visual,
+.cd-page .cd-before,
+.cd-page .cd-after,
+.cd-page .cd-after-grid,
+.cd-page .cd-before-console,
+.cd-page .cd-tech-ecosystem,
+.cd-page .cd-tech-panels,
+.cd-page .cd-tech-card,
+.cd-page .cd-related-link,
+.cd-page .cd-faq-help,
+.cd-page .cd-cta-window,
+.cd-page .cd-intro-window,
+.cd-page .cd-intro-metrics,
+.cd-page .cd-intro-environments,
+.cd-page .cd-hero-visual,
+.cd-page .cd-hero-window,
+.cd-page .cd-hero-window-grid,
+.cd-page .cd-hero-pipeline,
+.cd-page .cd-window,
+.cd-page .cd-window-bar,
+.cd-page .cd-alert-card,
+.cd-page .cd-chart-card,
+.cd-page .cd-metric,
+.cd-page .cd-metric-grid,
+.cd-page .cd-mini-node,
+.cd-page .cd-float,
+.cd-page .cd-float-row,
+.cd-page .cd-server-window,
+.cd-page .cd-app-window,
+.cd-page .cd-console,
+.cd-page .cd-code-window,
+.cd-page .cd-topology,
+.cd-page .cd-region,
+.cd-page .cd-zone,
+.cd-page .cd-stage,
+.cd-page .cd-rack {
+  border-color: rgba(255, 255, 255, 0.12);
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.03)),
+    rgba(11, 20, 36, 0.62);
+  color: var(--cd-ink);
+  box-shadow:
+    0 30px 80px -30px rgba(0, 0, 0, 0.7),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.cd-page .cd-tab-list,
+.cd-page .cd-env-tabs {
+  border: 1px solid var(--cd-line);
+  background: rgba(5, 11, 23, 0.5);
+}
+
+.cd-page .cd-tab,
+.cd-page .cd-tab:hover {
+  color: var(--cd-muted);
+  background: transparent;
+}
+
+.cd-page .cd-tab.is-active {
+  color: var(--cd-cyan);
+  background: rgba(103, 232, 249, 0.1);
+}
+
+.cd-page .cd-btn {
+  border-radius: 999px;
+  padding: 0 1.6rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.cd-page .cd-btn-solid,
+.cd-page .cd-btn-light,
+.cd-page .cd-btn-solid:hover,
+.cd-page .cd-btn-light:hover {
+  color: #0b1220;
+  background: var(--cd-cyan);
+  box-shadow: 0 10px 40px -8px rgba(103, 232, 249, 0.7);
+}
+
+.cd-page .cd-btn-solid:hover,
+.cd-page .cd-btn-light:hover {
+  box-shadow: 0 14px 50px -6px rgba(103, 232, 249, 0.9);
+}
+
+.cd-page .cd-btn-outline,
+.cd-page .cd-btn-quiet,
+.cd-page .cd-btn-outline:hover,
+.cd-page .cd-btn-quiet:hover {
+  color: var(--cd-ink);
+  border-color: rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.cd-page .cd-btn-outline:hover,
+.cd-page .cd-btn-quiet:hover {
+  border-color: var(--cd-cyan);
+  color: var(--cd-cyan-bright);
+}
+
+.cd-page .cd-text-cta,
+.cd-page .cd-text-cta:hover,
+.cd-page .cd-related-extra a,
+.cd-page .cd-related-extra a:hover,
+.cd-page .cd-final-contact a:hover {
+  color: var(--cd-cyan-bright);
+}
+
+.cd-page .cd-btn:focus-visible,
+.cd-page .cd-tab:focus-visible,
+.cd-page .cd-faq-trigger:focus-visible {
+  outline-color: var(--cd-accent-deep);
+}
+
+.cd-page .cd-tags li,
+.cd-page .cd-tags.is-light li,
+.cd-page .cd-cap-tag,
+.cd-page .cd-why-tag {
+  border-color: rgba(103, 232, 249, 0.24);
+  background: rgba(103, 232, 249, 0.1);
+  color: var(--cd-cyan-bright);
+  font-weight: 500;
+}
+
+.cd-page .cd-hero-keywords span {
+  border-color: var(--cd-line);
+  background: rgba(103, 232, 249, 0.08);
+  color: var(--cd-cyan-bright);
+}
+
+.cd-page .cd-hero-badge,
+.cd-page .cd-badge,
+.cd-page .cd-badge.is-cyan,
+.cd-page .cd-tag.is-cyan {
+  border-color: rgba(103, 232, 249, 0.35);
+  background: rgba(103, 232, 249, 0.12);
+  color: var(--cd-cyan-bright);
+}
+
+.cd-page .cd-badge-pulse,
+.cd-page .cd-dot,
+.cd-page .cd-dot-green,
+.cd-page .cd-dot-blue,
+.cd-page .cd-dot-violet,
+.cd-page .cd-dot-amber,
+.cd-page .cd-dot-muted {
+  background: var(--cd-cyan);
+  box-shadow: 0 0 0 3px rgba(103, 232, 249, 0.12);
+}
+
+.cd-page .cd-check-item svg,
+.cd-page .cd-text-cta svg,
+.cd-page .cd-related-link svg,
+.cd-page .cd-service-number,
+.cd-page .cd-service-category,
+.cd-page .cd-step-number,
+.cd-page .cd-tab-index,
+.cd-page .cd-industry-icon,
+.cd-page .cd-workflow-icon,
+.cd-page .cd-process-node span,
+.cd-page .cd-faq-number,
+.cd-page .cd-faq-chevron,
+.cd-page .cd-faq-item.is-open .cd-faq-chevron,
+.cd-page .cd-security-list li svg,
+.cd-page .cd-security-copy .cd-security-highlight svg,
+.cd-page .cd-faq-help-icon,
+.cd-page .cd-tech-arrow,
+.cd-page .cd-flow-arrow,
+.cd-page .cd-benefit-arrow,
+.cd-page .cd-side-icon,
+.cd-page .cd-stage-icon,
+.cd-page .cd-pipe-chip,
+.cd-page .cd-pipe-done,
+.cd-page .cd-integration-highlight svg {
+  color: var(--cd-cyan);
+}
+
+.cd-page .cd-faq-trigger,
+.cd-page .cd-faq-trigger:hover {
+  color: var(--cd-ink);
+}
+
+.cd-page .cd-faq-trigger:hover,
+.cd-page .cd-faq-item.is-open .cd-faq-trigger {
+  color: var(--cd-cyan-bright);
+}
+
+.cd-page .cd-bar,
+.cd-page .cd-mini-bar {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.cd-page .cd-bar-fill.is-cyan,
+.cd-page .cd-bar-fill.is-blue,
+.cd-page .cd-bar-fill.is-green,
+.cd-page .cd-bar-fill.is-violet {
+  background: var(--cd-cyan);
+}
+
+.cd-page .cd-window-dots i,
+.cd-page .cd-window-dots i:nth-child(2),
+.cd-page .cd-window-dots i:nth-child(3) {
+  background: rgba(103, 232, 249, 0.7);
+}
+
+.cd-page .cd-cta-orbit span,
+.cd-page .cd-cta-orbit span:nth-child(2),
+.cd-page .cd-cta-orbit span:nth-child(3),
+.cd-page .cd-cta-orbit span:nth-child(4) {
+  border-color: rgba(103, 232, 249, 0.2);
+}
+
+.cd-page .cd-hero-bg {
+  background-image:
+    linear-gradient(90deg, rgba(2, 6, 23, 0.94) 0%, rgba(2, 6, 23, 0.74) 45%, rgba(2, 6, 23, 0.32) 100%),
+    url("https://res.cloudinary.com/ugqc5gb8/image/upload/v1795791273/Ways_AI_Improves_Cloud_Infrastructure_Management_for_Enterprises.jpg");
+  background-size: cover;
+  background-position: top center;
+  background-repeat: no-repeat;
+}
+
+.cd-page .cd-hero-inner {
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+}
+
+.cd-page .cd-hero-copy {
+  width: min(100%, 960px);
+  max-width: 960px;
 }

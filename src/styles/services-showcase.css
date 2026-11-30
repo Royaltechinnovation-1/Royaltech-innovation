@@ -218,8 +218,35 @@
   padding-block: clamp(2rem, 1rem + 3vw, 5rem);
 }
 .svx-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   padding-top: clamp(7.5rem, 4rem + 7vw, 13rem);
   padding-bottom: clamp(2.75rem, 1.5rem + 5vw, 8rem);
+}
+.svx-hero > .svx-wrap {
+  position: relative;
+  z-index: 2;
+}
+.svx-hero-bg {
+  object-fit: cover;
+  object-position: center 40%;
+  z-index: 0;
+}
+.svx-hero-shade {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(100deg,
+      rgba(4, 10, 22, 0.92) 0%,
+      rgba(4, 10, 22, 0.72) 45%,
+      rgba(4, 10, 22, 0.38) 100%),
+    linear-gradient(180deg,
+      rgba(4, 10, 22, 0.35) 0%,
+      transparent 45%,
+      rgba(4, 10, 22, 0.55) 100%);
 }
 
 .svx-measure-lg {
@@ -251,6 +278,14 @@
 }
 .svx-root :is(.svx-card-core, .svx-card-ai, .svx-card-business) {
   padding: clamp(1.1rem, 0.8rem + 0.9vw, 2rem);
+}
+
+.svx-card-media {
+  position: relative;
+  height: 15rem;
+  margin: calc(-1 * clamp(1.1rem, 0.8rem + 0.9vw, 2rem)) calc(-1 * clamp(1.1rem, 0.8rem + 0.9vw, 2rem)) 1rem;
+  overflow: hidden;
+  border-radius: 1rem 1rem 0 0;
 }
 
 /* Brief highlight on the card a header link jumped to. */

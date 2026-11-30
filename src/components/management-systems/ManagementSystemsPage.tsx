@@ -1,3 +1,4 @@
+import { Inter } from "next/font/google";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -46,11 +47,9 @@ import {
   ClassroomVisual,
   CourseManagementVisual,
   CtaVisual,
-  EcosystemVisual,
   EnvironmentVisual,
   ExaminationVisual,
   FeatureVisual,
-  HeroVisual,
   IndustriesVisual,
   IntegrationVisual,
   IntroVisual,
@@ -66,6 +65,8 @@ import {
 } from "./visuals";
 import "./management-systems.css";
 
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
+
 const serviceVisuals = {
   "custom-lms-development": <LmsVisual />,
   "online-learning-platforms": <OnlineLearningVisual />,
@@ -77,7 +78,7 @@ const serviceVisuals = {
 function Breadcrumbs() {
   return (
     <nav className="ms-breadcrumb" aria-label="Breadcrumb">
-      <div className="ms-container">
+      {/* <div className="ms-container">
         <ol>
           <li><Link href="/">Home</Link></li>
           <li aria-hidden="true">/</li>
@@ -85,7 +86,7 @@ function Breadcrumbs() {
           <li aria-hidden="true">/</li>
           <li aria-current="page">Management Systems</li>
         </ol>
-      </div>
+      </div> */}
     </nav>
   );
 }
@@ -119,12 +120,11 @@ function Hero() {
             <span><Check size={14} /> Student, course, exam and reporting workflows</span>
           </div>
         </div>
-        <HeroVisual />
       </div>
-      <div className="ms-container ms-hero-bottom">
+      {/* <div className="ms-container ms-hero-bottom">
         <span className="ms-scroll-cue"><i /> Scroll to explore</span>
         <span>Education Software Development · LMS Platforms · Student Management · Online Examinations</span>
-      </div>
+      </div> */}
     </section>
   );
 }
@@ -238,7 +238,7 @@ function Features() {
           description="Explore education software functionality that can be planned around your students, courses, learning activities, examinations, instructors and reporting requirements."
         />
         <div data-reveal><TabShowcase items={items} label="Education management software features" /></div>
-        <div className="ms-feature-flow-wrap" data-reveal><EcosystemVisual /></div>
+        {/* <div className="ms-feature-flow-wrap" data-reveal><EcosystemVisual /></div> */}
       </div>
     </section>
   );
@@ -541,8 +541,8 @@ function Benefits() {
         />
         <div data-reveal><BenefitsVisual /></div>
         <ul className="ms-benefit-grid" data-reveal>
-          {benefits.map((benefit) => (
-            <li key={benefit.title}><CheckItem><strong>{benefit.title}</strong> — {benefit.text}</CheckItem></li>
+          {benefits.map((benefit,idx) => (
+            <CheckItem key={idx}><strong>{benefit.title}</strong> — {benefit.text}</CheckItem>
           ))}
         </ul>
       </div>
@@ -635,7 +635,7 @@ function FinalCta() {
 
 export default function ManagementSystemsPage() {
   return (
-    <div className="ms-page">
+    <div className={`ms-page ${inter.variable}`}>
       <ScrollReveal />
       <Breadcrumbs />
       <Hero />
